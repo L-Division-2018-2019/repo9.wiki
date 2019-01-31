@@ -27,3 +27,21 @@ The stream's ebb and flow gives capacity to turn the water wheel, which lifts wa
 
 
 ![Trash Wheel Project](]. https://www.baltimorewaterfront.com/wp-content/uploads/2016/04/MTW-blog-pic-e1463409918904.jpg)
+
+**# DIY PROJECTS**
+1. YouTube https://www.youtube.com/watch?v=BnjyILIkLBM
+2. Skyfi Labs https://www.skyfilabs.com/project-ideas/water-cleaning-boat
+3. YouTube https://www.youtube.com/watch?v=vWbp2mlLBvY
+4. Miss-Ocean http://www.miss-ocean.com/Media_Press_Articles/Globalspec_Insights_IHS_Engineering_360_Robot_Vessel_Could_Clean_Ocean_Trash.htm
+5. asme.org https://www.asme.org/engineering-topics/articles/robotics/remote-robot-cleans-trash-water
+6. Afternoon DC http://www.afternoondc.in/city-news/vesit-students-design-robot-that-cleans-water-bodies/article_190899
+7. YouTube https://www.youtube.com/watch?v=b7N5ttvnHz8
+8. YouTube https://youtu.be/vruZVg6j9-I
+9. YouTube https://www.youtube.com/watch?v=j49T4-yNe80
+10. Ottawa Business Journal  https://obj.ca/article/techopia-ottawa-made-robot-clean-westboro-beach-summer
+11. Stuff   https://www.stuff.co.nz/environment/107589138/beach-cleaning-robot-collects-litter-but-also-raises-awareness-of-pollution-harm
+12. The Hindu https://www.thehindu.com/features/downtown/robot-joins-clean-india-mission/article6895374.ece
+13. The Nation http://www.nationmultimedia.com/detail/national/30333842
+14. Robot Shop https://www.robotshop.com/uk/dronyx-solarino-sand-beach-robotic-cleaner.html
+15. Research Gate https://www.researchgate.net/publication/310474598_Modular_robot_used_as_a_beach_cleaner
+
