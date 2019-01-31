@@ -45,3 +45,21 @@ The stream's ebb and flow gives capacity to turn the water wheel, which lifts wa
 14. Robot Shop https://www.robotshop.com/uk/dronyx-solarino-sand-beach-robotic-cleaner.html
 15. Research Gate https://www.researchgate.net/publication/310474598_Modular_robot_used_as_a_beach_cleaner
 
+**# # Components and sub components needed**
+
+**## Microcontroller (8091)**
+
+![Microcontroller (8091)](https://5.imimg.com/data5/TG/LU/MY-3386804/at89s52-24pu-500x500.png)
+
+A microcontroller is essentially a PC which is put on a solitary incorporated circuit chip. It comprises of memory, a processor, just as information yield interfaces. Microcontrollers are customized to run a specific undertaking, which implies, if there is a need to change or improve its usefulness, one must introduce another program on the chip. 
+
+
+Highlights that separate microcontrollers from different PCs (PC, PC, server, and so on.) are: 
+
+•	All capacities are set on a solitary chip in a littler and increasingly minimal scale.
+ 
+•	It is modified to play out a specific assignment; so as to change its usefulness new programming must be introduced. 
+
+•	It expends less power since every single physical trademark are littler and less vitality requesting than in a PC, PC or server. Engineers of microcontrollers focus on low vitality request so portable applications that utilization batteries can work longer.[9]
+
+
