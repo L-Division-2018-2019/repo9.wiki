@@ -1,0 +1,7 @@
+Robots are the machines that are customized by people for a particular reason. Robots are equipped for conveying complex activities in a brief time frame contrasted with people. Along these lines robots in 21st have acquired a transformation the field of science and innovation to influence the human life to exist very to serenely.
+ 
+A shoreline cleaning robot is a model that is remote controlled shoreline cleaning machine ready to move both on wet and dry sandy landscape and to expel garbage and other outside issue. This machine can be intended to give agreeable and low ecological answer for shoreline cleaning. It is quiet an eco-accommodating in light of the fact that this machine is absolutely electrically determined and doesn't utilize internal combustion motor or water powered framework. It utilizes electric straight actuators to design the working dept. parameter and to execute junk emptying activities. [1]
+
+Water is an essential requirement for our survival and henceforth it ought to be to our greatest advantage to keep our water assets free from contamination. 
+
+Without proper garbage disposal facility, the act of dumping trash into close-by water bodies has turned out to be very regular as of late and has presented long haul negative effects both on biodiversity of the region and just as on the neighborhood condition.
