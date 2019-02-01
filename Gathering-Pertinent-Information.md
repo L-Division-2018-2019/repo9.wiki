@@ -138,14 +138,11 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 |1    |       Rover            |Primary body of the robot containing  joints and link,thus acting as a manipulator|https://www.elprocus.com/pick-n-place-robot/|
 |2    |End Effectors|A body connected to the last end of the rover which helps in gripping and handling object similar to human arm|https://www.universal-robots.com/plus/end-effectors/|
 |3    |Actuators|It is the driver of the robot which helps in its actuation. It may contain stepper motor, servo motor, hydraulic and pneumatic components etc.	|http://www.htl-worldwide.com/the-difference-between-pneumatic-hydraulic-and-electrical-actuators/|
-|4    |Sensors|May include touch sensor, IR sensor, Bluetooth sensor etc. which helps the robot to work smoothly by sensing the obstacles as well as the objects (garbage at the beach) which are to be collected| https://www.electronicshub.org/ir-sensor/
+|4    |Sensors|May include touch sensor, IR sensor, Bluetooth sensor etc. which helps the robot to work smoothly by sensing the obstacles as well as the objects (garbage at the beach) which are to be collected| https://www.electronicshub.org/ir-sensor/ & https://www.sensopart.com/en/products/distance-sensors|
+|5     |Controllers|It is one of the main parts of the robot, helps in controlling each and every movable part through electromagnetic signals thus making it more powerful and effective beach cleaning machine	https://www.electronicshub.org/bluetooth-controlled-robot-using-arduino/ & https://en.wikipedia.org/wiki/Industrial_robot
 
- 
-https://www.sensopart.com/en/products/distance-sensors|
-|5   |	Controllers	|It is one of the main parts of the robot, helps in controlling each and every movable part through electromagnetic signals thus making it more powerful and effective beach cleaning machine|	https://www.electronicshub.org/bluetooth-controlled-robot-using-arduino/
+|
 
-
-https://en.wikipedia.org/wiki/Industrial_robot|
 
 
 
