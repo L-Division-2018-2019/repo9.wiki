@@ -187,3 +187,5 @@ Solarino Sand Beach Cleaner Robot is a complete solution for all your needs: it 
 ![4](https://user-images.githubusercontent.com/46890566/52128826-f8d37d80-265b-11e9-99bf-ab9e1b21ca00.jpg)
 
 5) Supra Maxum cost-effective beach maintenance: The Supra maxum is perfectly usable for cleaning both dry and wet sand. Smaller investments that make it possible to keep beaches flawlessly clean by machine.
+![5](https://user-images.githubusercontent.com/46890566/52129408-721fa000-265d-11e9-88f5-1eb0a6cf23db.jpg)
+
