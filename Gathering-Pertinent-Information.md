@@ -172,6 +172,8 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 1) The automated 3D printing mobile robot is equipped with optical and acoustic sensors that can sift through the sand and detect and collect plastic trash. It can also detect existing recycling bins and collect additional plastics from them by using its sturdy mechanical arm.
 The collected trash is melted down into filament. Then, using an integrated 3D printer, the filament is automatically transformed and printed into a brand new recycling bin, which is then placed in high-traffic areas on the beach, encouraging people to actually use the bins instead of viewing the ocean as one giant garbage can. 
+![3d print robot](https://user-images.githubusercontent.com/46890566/52128347-bbbabb80-265a-11e9-959b-06cefe6bd989.jpg)
+
 
 2) The machine is small and self-propelled The Beach cleaning operates via a loading roller carrying sand and debris in a sieve, of the machine width, with traverse movement, that allows to deposit the debris in a basket of garbage collection and drop the clean sand. It's very handy and fits well with the cleaning to be carried out in the middle of the umbrellas. Delfino is supplied with two types of sieve, one with fine mesh and the other with larger mesh. The engine has an oil alert system to facilitate the turning off of the engine in case of a lack of oil. The Beach cleaning is built according to CE norms. 
 
