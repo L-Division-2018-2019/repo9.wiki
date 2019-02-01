@@ -148,23 +148,23 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 ![Rover](https://therobotsource.com/3600-large_default/pre-assembled-6wd-rover-robot-chassis.jpg)
 
-**## Rover**
+**## Rover [31]**
 
 ![End Effector](https://i1.wp.com/bestperformancegroup.com/wp-content/uploads/2013/10/Lynx6Coords.jpg)
 
-**## End Effector**
+**## End Effector [32]**
 
 ![Electric Actuators](https://www.olsenactuation.com/images/linear-actuators.jpg)
 
-**## Electric Actuators**
+**## Electric Actuators [33]**
 
 ![Sensors](https://www.electronicshub.org/wp-content/uploads/2017/11/Types-of-Sensors-Image-2.jpg)
 
-**## Sensors**
+**## Sensors [34]**
 
 ![Controllers](https://www.parallax.com/sites/default/files/news/S3-02.png)
 
-**## Controller**
+**## Controller [35]**
 
 
 
