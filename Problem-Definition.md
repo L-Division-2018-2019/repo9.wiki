@@ -19,8 +19,18 @@
 |9|What should be the dimension of the robot?|Its length x width x height should be less than 10cm x 10cm x 15cm|Constraints
 |10|What should be the range of operation of the robot?|It must operate at-least 8 meter from the controller
 |11|what should be the weight of the robot?|The weight should be less than 1.5 kg|
-|12|what amount of weight of the garbage at the beach should the robot be able to pick?|It must be able to pick waste within the range of 10-20 gram|
+|12|what amount of weight of the garbage at the beach should the robot be able to pick?|It must be able to pick waste within the range of 10-20 grams|
 |13|What should be the cost of the robot?|The cost of the robot must be less than 4000 rupees|
+
+
+# **Requirement table from the survey**
+|Observation                 |Requirement                       |
+|----------------------------|----------------------------------|
+|Based on weight of the garbage the robot could pick|Robot should be capable of lifting garbage weighing 10-20 grams|
+|Based on client's Budget|The cost of the robot should be within the limit of 4000 rupees|
+|Based on types of garbage picked by the robot|The robot should be capable of distinguishing between dry and wet waste and putting it in the respective bin|
+|Based on client's operating need|Robot must communicate at least 8 meter from the controller|
+|Based on client's expectation|The robot should weigh less than 1.5 kg|
 
 
 
