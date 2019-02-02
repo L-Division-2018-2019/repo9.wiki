@@ -8,6 +8,7 @@ Mr.Kaushik
 # **Users**
 The Government of India
 
+
 |SI.NO.|  Question                                 |Answer                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
 |  1  |  How the robot to be communicated |       It should be wireless                         | Objectives          
