@@ -195,3 +195,38 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 ![5](https://user-images.githubusercontent.com/46890566/52129408-721fa000-265d-11e9-88f5-1eb0a6cf23db.jpg)
 
+
+# **Cost Estimation**
+
+
+|Components|Cost in Rupees|Links|
+|----------|--------------|-----|
+|AT89S52 (8051 Microcontroller)|195|https://www.tanotis.com/products/multicomp-mcksk400m2r2f12s-electrolytic-capacitor-2-2-iuml-iquest-frac12-f-400-v-sk-series-iuml-iquest-frac12-20-radial-leaded-8-mm?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk-rZPPALcb-HndpQgEUwvUPqWARThcKBU_SBv6TkP5t1s_KsiZLb0xoCeCAQAvD_BwE|
+|Robotic Chassis|177|	https://robokits.co.in/robot-parts/robot-chassis/metal-chassis-advanced-for-robots?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FGaymN8yDGXb8saYC_L6Q9Zl6GW_yZf_ExHZXk5cJIM02Ag5POdCq0aAtLiEALw_wcB|
+|RF Module(Transmitter and Emitter)	|103|	https://robu.in/product/433mhz-tx-rx-module/?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FG1ZL1JYxrTff8UMl2RFoM8TRieNTsFUcRtOGeD9665msiqBsJFusMaAtooEALw_wcB|
+|DC Motor	|127|	https://www.flipkart.com/numex-12-volt-dc-motor-multicolor/p/itmf2vna2fhuc6j5?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FFdXtLEn7Bmu_WW7OIvrWS_V0AF3-xt1oAY6NZFZAZwB43HEj0RLjEaAk4NEALw_wcB&pid=ETYF2UWBRZZ6HPPG&lid=LSTETYF2UWBRZZ6HPPGLBIE8T&marketplace=FLIPKART&cmpid=content_learning-toy_8965229628_gmc_pla&tgi=sem,1,G,11214002,g,search,,301302884581,1o4,,,c,,,,,,,&ef_id=Cj0KCQiAkMDiBRDNARIsACKP1FFdXtLEn7Bmu_WW7OIvrWS_V0AF3-xt1oAY6NZFZAZwB43HEj0RLjEaAk4NEALw_wcB:G:s&s_kwcid=AL!739!3!301302884581!!!g!297659526158
+|Motor Driver IC	|119|	https://robu.in/product/l293d-motor-driver-module/?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FGqryUy9YmqhLKj_pkzgpgQK8ayS3OdDAb61uJE9fF5-UBL9mUtykMaAoMrEALw_wcB|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
