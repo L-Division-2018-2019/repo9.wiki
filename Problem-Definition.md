@@ -35,15 +35,15 @@
 
 
 
-# LIST OF OBJECTIVES BASED ON PRIORITY
+# **LIST OF OBJECTIVES BASED ON PRIORITY**
 •	LOCOMOTIVE
 •	WIRELESS
 •	RUGGED
 •	APPEARANCE
 •	USER FRIENDLY
-**# **Problem Definition VERSION 1(Including Objectives)
+## **Problem Definition VERSION 1(Including Objectives)**
 Design a locomotive beach cleaning robot which should be wireless and rugged in nature. It should be aesthetically pleasing and user friendly (Eco friendly).
-Constraints
+### **Constraints**
 •	Budget – less than 4000 rupees
 •	Range of operation- Within 8 m from the controller
 •	Weight of the robot-less than 1.5 kg
@@ -52,17 +52,12 @@ Constraints
 
 Problem Definition VERSION 2(Including Objectives and Constraints)
 Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller
-**# **Functions
+## **Functions**
 •	Must be able to move on the land as well as on water
 •	must be able to distinguish between dry and wet waste
 •	Must be able to put dry and wet waste to the respective built in collector
 
 
-Problem Definition VERSION 3(Including objectives, constraints and Functions)
+## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
 Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller. The robot should be able to move both on land and water, by distinguishing between the dry and wet waste and accordingly putting in to its waste collecting bin.
-
-
-
-
-
