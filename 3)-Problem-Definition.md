@@ -14,7 +14,7 @@ The Government of India
 |  1  |  How the robot to be communicated |       It should be wireless                         | Objectives          
 |  2  |  Should the robot pick the garbage by moving or by stationary standing|   It should be movable                         
 |  3  |  What do you prefer between the good looking and ruggedness of the robot? |   It should be rugged                                   
-|  4  |  How do you want the robot to be built | It must be Eco-friendly (Built with metals. not with plastics)                        
+|  4  |  How do you want the robot to be built | It must be Eco-friendly                        
 |5|How do you want the robot to behave at the waste?|It must be able to collect the waste|Functions
 |6|What do you want the robot to do with the collect wastes?|It must be able to store in the bin until it is full
 |7|In particular,Where do you want the robot to clean the waste at beaches?|It must move on sand as well as float in water to collect waste
