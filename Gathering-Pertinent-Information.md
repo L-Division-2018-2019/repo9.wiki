@@ -7,9 +7,9 @@ Water is an essential requirement for our survival and henceforth it ought to be
 Without proper garbage disposal facility, the act of dumping trash into close-by water bodies has turned out to be very regular as of late and has presented long haul negative effects both on biodiversity of the region and just as on the neighborhood condition.
 
 
-**# Existing solution to the problem**
+# **Existing solution to the problem**
 
-**## 1. SeaBin project**
+## **1. SeaBin project**
 
 Many existing arrangements have much human obstruction which isn't anything but difficult to utilize. 
 Ocean receptacle is one of the sorts. It has gliding pail like structure associated with a siphon. The inward piece of container is secured with filter bag. It takes in water alongside squanders; water goes through to the siphon and after that to the water source. Squanders are gathered clinched and should be arranged off. The fundamental weaknesses are stationary item and not versatile. It must be utilized to clean at the banks of the waterway yet not far from it. [2]
@@ -17,7 +17,7 @@ Ocean receptacle is one of the sorts. It has gliding pail like structure associa
 ![Sea Bin Project](https://cdn.materialdistrict.com/wp-content/uploads/2017/12/the-seabin-project-cleans-up-the-first-marina-in-the-netherlands-01.jpg)
 
 
-**## 2.Trash Wheel Project**
+## **2.Trash Wheel Project**
 
 The Inner Harbor Water Wheel, or "Mr. Trash Wheel" to local people, joins old and new innovation to outfit the intensity of water and daylight to gather litter and garbage streaming down the Jones Falls River. 
 
@@ -27,7 +27,7 @@ The stream's ebb and flow gives capacity to turn the water wheel, which lifts wa
 
 ![Trash Wheel Project](https://www.baltimorewaterfront.com/wp-content/uploads/2016/04/MTW-blog-pic-e1463409918904.jpg)
 
-**# DIY PROJECTS**
+## **DIY PROJECTS**
 1. YouTube https://www.youtube.com/watch?v=BnjyILIkLBM
 2. Skyfi Labs https://www.skyfilabs.com/project-ideas/water-cleaning-boat
 3. YouTube https://www.youtube.com/watch?v=vWbp2mlLBvY
@@ -44,9 +44,9 @@ The stream's ebb and flow gives capacity to turn the water wheel, which lifts wa
 14. Robot Shop https://www.robotshop.com/uk/dronyx-solarino-sand-beach-robotic-cleaner.html
 15. Research Gate https://www.researchgate.net/publication/310474598_Modular_robot_used_as_a_beach_cleaner
 
-**# # Components and sub components needed**
+# **Components and sub components needed**
 
-**## Microcontroller (8091)**
+## **Microcontroller (8091)**
 
 ![Microcontroller (8091)](https://5.imimg.com/data5/TG/LU/MY-3386804/at89s52-24pu-500x500.png)
 
@@ -61,13 +61,13 @@ Highlights that separate microcontrollers from different PCs (PC, PC, server, an
 
 •	It expends less power since every single physical trademark are littler and less vitality requesting than in a PC, PC or server. Engineers of microcontrollers focus on low vitality request so portable applications that utilization batteries can work longer.[9]
 
-**## Robotic Chassis**
+## **Robotic Chassis**
 
 ![Robotic Chassis](https://cdn-global-hk.hobbyking.com/media/catalog/product/cache/2/image/9df78eab33525d08d6e5fb8d27136e95/legacy/catalog/26250.jpg)
 
 The primary body of the body is made of two layer Laser-Cut Clear-Acrylic sheet and can hold two apparatus engines on either sides. The undercarriage has enough gaps and openings for mounting battery holder, Motor Drivers, and furthermore an arduino board. The plan is with the end goal that the wires can be conveniently covered up under the modules and best deck. This pack can be utilized to manufacture a robot for separation detecting, Obstacle Avoidance, Line devotee, Flame Detector, Speed Tester, Wireless remote controlled Car, and some other innovative works you can consider [11]
 
-**## RF Module (Transmitter and Emitter)**
+## **RF Module (Transmitter and Emitter)**
 
 ![RF Module(Transmitter and Emitter)](https://www.engineersgarage.com/sites/default/files/RF%20Module.jpg)
 
@@ -79,14 +79,14 @@ This RF module involves a RF Transmitter and a RF Receiver. The transmitter/coll
 
 The RF module is frequently utilized alongwith a couple of encoder/decoder. The encoder is utilized for encoding parallel information for transmission feed while gathering is decoded by a decoder. HT12E-HT12D, HT640-HT648, and so on are some usually utilized encoder/decoder combine ICs.[13]
 
-**## DC Motor**
+## **DC Motor**
 
 ![DC Motor](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg)
 
 
 A basic DC engine has a stationary arrangement of magnets in the stator and an armature with at least one windings of protected wire folded over a delicate iron center that thinks the attractive field. The windings ordinarily have different pivots the center, and in huge engines there can be a few parallel current ways. The closures of the wire winding are associated with a commutator. The commutator permits every armature curl to be empowered thus and interfaces the turning loops with the outside power supply through brushes.[16]
 
-**## Motor Driven IC**
+## **Motor Driven IC**
 
 ![Motor Driven IC](https://www.jsumo.com/l298n-dual-motor-driver-ic-2a-5v-46v-768-84-B.jpg)
 
@@ -94,44 +94,44 @@ A basic DC engine has a stationary arrangement of magnets in the stator and an a
 Motor Driver ICs are principally utilized in self-ruling apply autonomy as it were. Additionally most chip work at low voltages and require a little measure of current to work while the engines require a moderately higher voltages and current . Along these lines current can't be provided to the engines from the microchip. This is the essential requirement for the motor driver IC.[18]
 
 
-**## Servo Motor**
+## **Servo Motor**
 
 ![Servo Motor](https://www.edgefx.in/wp-content/uploads/2016/05/Servo-Motor-300x195.jpg)
 
 The servo engine is most normally utilized for high innovation gadgets in the modern application like robotization innovation. It is an independent electrical gadget, that pivot parts of a machine with high proficiency and extraordinary accuracy. The yield shaft of this engine can be moved to a specific edge. Servo engines are primarily utilized in home hardware, toys, autos, planes, etc.This article examines about what is a servo engine, servo engine working, servo engine types and its applications.[20]
 
-**## Voltage regulated IC**
+## **Voltage regulated IC**
 
 ![Voltage Regulated IC](https://electronicsforu.com/wp-contents/uploads/2016/10/Lm7805-pinout-diagram-300x238.png)
 
 Voltage sources in a circuit may have fluctuation which results in variable voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC).[22]
 
-**## IC Socket**
+## **IC Socket**
 
 ![IC Socket](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/423x423/9df78eab33525d08d6e5fb8d27136e95/2/9/2932_large_16_pin_ic_holder.jpg)
 
 An IC socket is utilized in gadgets that contain an incorporated circuit. it is utilized as a placeholder for IC chips and is utilized so as to permit safe evacuation and inclusion of IC chips since IC chips may end up harmed from warmth because of soldering.[24]
 
-**## Bluetooth Device**
+## **Bluetooth Device**
 
 ![Bluetooth Device](http://aopen.jp/tech/techinside/images/bluebooth3.jpg)
 
 The standard of Bluetooth (a chipset) is to exchange data and voices at the frequency of ISM Band. Each Bluetooth innovation gadgets do accompany a standard deliver for you to one-to-one or one-to-seven with exchanging range up to 10 meters (100 meters to pursue), utilizing low power radio. Bluetooth don't just have high exchange rate of 1MB/s, it additionally could be encoded with stick code. With hopping rate of 1600 bounces for each second, it's hard to be captured and are less hindered by electromagnetic wave.[26]
 
-**## Stepper Motor**
+## **Stepper Motor**
 
 ![Stepper Motor](https://www.islproducts.com/wp-content/uploads/Stepper-Motor-Construction.jpg)
 
 A stepper motor is a BMDC electric engine that moves in exact points, called steps, by changing over a steps of electrical pulses into rotational movement. They won't create nonstop movement from a persistent input voltage, and it will remain at a specific position as long as the power may be switched on. they  are controlled with the utilization of discrete electrical pulses . Each pulse will rotate the motor shaft by a fixed point called a "step".[28]
 
-**## Arduino Boards**
+## **Arduino Boards**
 
 ![Arduino Board](https://www.arduino.cc/en/uploads/Main/ArduinoBT.jpg)
 
 Arduino board is an open-source stage used to make hardware ventures. It comprises of both a microcontroller and an Integrated Development Environment (IDE) that keeps running on your PC, used to compose and transfer PC code to the physical board.The stage of an Arduino has turned out to be extremely well known with fashioners or understudies simply beginning with hardware, and for an incredible reason[30]
 
 
-**# Components and their mechanism**
+# **Components and their mechanism**
 
 |SI NO|Components or Parts Used|Mechanism/Working principle identified|Links|
 |-----|------------------------|--------------------------------------|-----|
@@ -143,32 +143,32 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 
 
-**# Images Of The Components**
+# **Images Of The Components**
 
 
 ![Rover](https://therobotsource.com/3600-large_default/pre-assembled-6wd-rover-robot-chassis.jpg)
 
-**## Rover [31]**
+## **Rover [31]**
 
 ![End Effector](https://i1.wp.com/bestperformancegroup.com/wp-content/uploads/2013/10/Lynx6Coords.jpg)
 
-**## End Effector [32]**
+## **End Effector [32]**
 
 ![Electric Actuators](https://www.olsenactuation.com/images/linear-actuators.jpg)
 
-**## Electric Actuators [33]**
+## **Electric Actuators [33]**
 
 ![Sensors](https://www.electronicshub.org/wp-content/uploads/2017/11/Types-of-Sensors-Image-2.jpg)
 
-**## Sensors [34]**
+## **Sensors [34]**
 
 ![Controllers](https://www.parallax.com/sites/default/files/news/S3-02.png)
 
-**## Controller [35]**
+## **Controller [35]**
 
 
 
-# Direct Solutions available to our need statement
+ # **Direct Solutions available to our need statement**
 
 1) The automated 3D printing mobile robot is equipped with optical and acoustic sensors that can sift through the sand and detect and collect plastic trash. It can also detect existing recycling bins and collect additional plastics from them by using its sturdy mechanical arm.
 The collected trash is melted down into filament. Then, using an integrated 3D printer, the filament is automatically transformed and printed into a brand new recycling bin, which is then placed in high-traffic areas on the beach, encouraging people to actually use the bins instead of viewing the ocean as one giant garbage can. 
