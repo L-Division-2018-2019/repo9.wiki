@@ -215,8 +215,8 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 |Push Button	|150|	https://www.thingbits.net/products/on-off-power-button-pushbutton-toggle-switch?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk1vltW4w-47sHXYZVnz9MdC_r2pem6aPZwYG_oR7h29YwTtkLAfE6RoCAtsQAvD_BwE|
 |Diodes|	13|	https://www.tanotis.com/products/diodes-inc-1n4001-t-standard-recovery-diode-50-v-1-a-single-1-v-30-a?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk_tvnKpzt1rwjJYGLzQiQ0OtvUYeDpV_qthM97_qPmQJPXeXkSeNIhoC2boQAvD_BwE|
 |PCB	|120|	https://robu.in/product/915-cm-universal-pcb-prototype-board-double-sided/?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk4qbfbJ7PQas862hPFDBilHzjFCfuzLwBFPQzgaA0-nGjYfi_lg8gBoCIkYQAvD_BwE|
-|LEDs| |
-|Battery| |
+|LEDs| 67 for 100pcs|https://www.amazon.in/Generic-B00C743105-Component7-Emitting-Pieces/dp/B01B0NY7BS/ref=sr_1_13?ie=UTF8&qid=1549110093&sr=8-13&keywords=led|
+
 
 
 
