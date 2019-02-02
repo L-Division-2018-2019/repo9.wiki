@@ -32,7 +32,7 @@
 |Based on client's expectation|The robot should weigh less than 1.5 kg|
 
 
-# **Priority Comparison Chart**
+# **Priority Comparison Chart (PCC)**
 
 |       | Rugged |Locomotive|User friendly| Wireless |Appearance |Score|
 |-------|--------|----------|-------------|----------|-----------|-----|
