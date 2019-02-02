@@ -8,10 +8,10 @@
 
 |SI.NO.|  Question                                 |Answer                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
-|  1  |  Should the robot be wired or wireless |       It should be wireless                         | Objectives          
+|  1  |  How the robot to be communicated |       It should be wireless                         | Objectives          
 |  2  |  Should the robot pick the garbage by moving or by stationary standing|   It should be movable                         
 |  3  |  What do you prefer between the good looking and ruggedness of the robot? |   It should be rugged                                   
-|  4  |  Should the robot be Eco-friendly (Using metal body) or should be built with plastic | It must be Eco-friendly           
+|  4  |  How do you want the robot to be built | It must be Eco-friendly (Built with matals. not with plastics)          
 |  5  |  Should the robot operate on battery or with solar panel? |It must operate on a battery      |Functions                 
 |6|How do you want the robot to behave at the waste?|It must be able to distinguish between dry and wet waste
 |7|What do you want the robot to do with the distinguished wastes?|It must put dry and wet waste to its respective bins
