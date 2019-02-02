@@ -15,8 +15,8 @@ The Government of India
 |  2  |  Should the robot pick the garbage by moving or by stationary standing|   It should be movable                         
 |  3  |  What do you prefer between the good looking and ruggedness of the robot? |   It should be rugged                                   
 |  4  |  How do you want the robot to be built | It must be Eco-friendly (Built with metals. not with plastics)                        
-|5|How do you want the robot to behave at the waste?|It must be able to distinguish between dry and wet waste|Functions
-|6|What do you want the robot to do with the distinguished wastes?|It must put dry and wet waste to its respective bins
+|5|How do you want the robot to behave at the waste?|It must be able to pick the waste|Functions
+|6|What do you want the robot to do with the picked wastes?|It must be able to store in the bin until it is full
 |7|In particular,Where do you want the robot to clean the waste at beaches?|It must move on sand as well as float in water to collect waste
 |8|What should be the dimension of the robot?|Its length x width x height should be less than 10cm x 10cm x 15cm|Constraints
 |9|What should be the range of operation of the robot?|It must operate within 8 meter from the controller
@@ -81,16 +81,15 @@ Design a locomotive beach cleaning robot which should be wireless, rugged in nat
 
 •	Must be able to move on the land as well as on water
 
-•	must be able to distinguish between dry and wet waste
+•	Must be able to collect the garbage at the beach
 
-•	Must be able to put dry and wet waste to the respective built in collector
+•	Must be able to collect the garbage and dump in the bin until its full
 
 
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller. The robot should be able to move both on land and water, by distinguishing between the dry and wet waste and accordingly putting in to its waste collecting bin.
-
+Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller. The robot should be able to move both on land and water, by collecting the garbage and dump in the bin until its full
 
 
 
