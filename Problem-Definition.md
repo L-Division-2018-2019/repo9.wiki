@@ -36,11 +36,16 @@
 
 
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
-•	LOCOMOTIVE
-•	WIRELESS
-•	RUGGED
-•	APPEARANCE
-•	USER FRIENDLY
+•LOCOMOTIVE
+
+•WIRELESS
+
+•RUGGED
+
+•APPEARANCE
+
+•USER FRIENDLY
+
 ## **Problem Definition VERSION 1(Including Objectives)**
 Design a locomotive beach cleaning robot which should be wireless and rugged in nature. It should be aesthetically pleasing and user friendly (Eco friendly).
 ### **Constraints**
