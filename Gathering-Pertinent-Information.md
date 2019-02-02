@@ -206,6 +206,35 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 |RF Module(Transmitter and Emitter)	|103|	https://robu.in/product/433mhz-tx-rx-module/?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FG1ZL1JYxrTff8UMl2RFoM8TRieNTsFUcRtOGeD9665msiqBsJFusMaAtooEALw_wcB|
 |DC Motor	|127|	https://www.flipkart.com/numex-12-volt-dc-motor-multicolor/p/itmf2vna2fhuc6j5?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FFdXtLEn7Bmu_WW7OIvrWS_V0AF3-xt1oAY6NZFZAZwB43HEj0RLjEaAk4NEALw_wcB&pid=ETYF2UWBRZZ6HPPG&lid=LSTETYF2UWBRZZ6HPPGLBIE8T&marketplace=FLIPKART&cmpid=content_learning-toy_8965229628_gmc_pla&tgi=sem,1,G,11214002,g,search,,301302884581,1o4,,,c,,,,,,,&ef_id=Cj0KCQiAkMDiBRDNARIsACKP1FFdXtLEn7Bmu_WW7OIvrWS_V0AF3-xt1oAY6NZFZAZwB43HEj0RLjEaAk4NEALw_wcB:G:s&s_kwcid=AL!739!3!301302884581!!!g!297659526158
 |Motor Driver IC	|119|	https://robu.in/product/l293d-motor-driver-module/?gclid=Cj0KCQiAkMDiBRDNARIsACKP1FGqryUy9YmqhLKj_pkzgpgQK8ayS3OdDAb61uJE9fF5-UBL9mUtykMaAoMrEALw_wcB|
+|Voltage Driven IC	|112|	https://www.amazon.in/vasp-LM317-Adjustable-Voltage-Regulator/dp/B07H36WB1V?tag=googinhydr18418-21|
+|IC Socket	|199|	https://www.amazon.in/vasp-LM317-Adjustable-Voltage-Regulator/dp/B07H36WB1V?tag=googinhydr18418-21|
+|Resistor	|50|	https://www.tanotis.com/products/multicomp-mcksk400m2r2f12s-electrolytic-capacitor-2-2-iuml-iquest-frac12-f-400-v-sk-series-iuml-iquest-frac12-20-radial-leaded-8-mm?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk-rZPPALcb-HndpQgEUwvUPqWARThcKBU_SBv6TkP5t1s_KsiZLb0xoCeCAQAvD_BwE|
+|Capacitor|	13|	https://www.tanotis.com/products/multicomp-mcksk400m2r2f12s-electrolytic-capacitor-2-2-iuml-iquest-frac12-f-400-v-sk-series-iuml-iquest-frac12-20-radial-leaded-8-mm?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk-rZPPALcb-HndpQgEUwvUPqWARThcKBU_SBv6TkP5t1s_KsiZLb0xoCeCAQAvD_BwE|
+|Transistors	|123|	https://www.banggood.com/10Pcs-TO-92-Triode-Transistor-BC547-BC557-NPN-PBP-Low-Power-Transistors-p-1305826.htmlgmcCountry=IN&currency=INR&createTmp=1&utm_source=googleshopping&utm_medium=cpc_elc&utm_content=frank&utm_campaign=pla-ele-in-pc-0428&gclid=CjwKCAjw5ZPcBRBkEiwA-avvk39amtWqxbYscT7TxZ04xvyDux9BHrgEnoFGojABNOcpmc_NDVUb3hoCN7wQAvD_BwE&cur_warehouse=CN|
+|Cables and connectors	|60|	https://www.robotshop.com/en/cables-wires-connectors-en.html|
+|Push Button	|150|	https://www.thingbits.net/products/on-off-power-button-pushbutton-toggle-switch?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk1vltW4w-47sHXYZVnz9MdC_r2pem6aPZwYG_oR7h29YwTtkLAfE6RoCAtsQAvD_BwE|
+|Diodes|	13|	https://www.tanotis.com/products/diodes-inc-1n4001-t-standard-recovery-diode-50-v-1-a-single-1-v-30-a?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk_tvnKpzt1rwjJYGLzQiQ0OtvUYeDpV_qthM97_qPmQJPXeXkSeNIhoC2boQAvD_BwE|
+|PCB	|120|	https://robu.in/product/915-cm-universal-pcb-prototype-board-double-sided/?gclid=CjwKCAjw5ZPcBRBkEiwA-avvk4qbfbJ7PQas862hPFDBilHzjFCfuzLwBFPQzgaA0-nGjYfi_lg8gBoCIkYQAvD_BwE|
+|LEDs| |
+|Battery| |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
