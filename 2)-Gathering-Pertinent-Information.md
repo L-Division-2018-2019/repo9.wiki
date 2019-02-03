@@ -229,6 +229,7 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 # **Relevant Hints and ideas **
 
 1. JCB waste handler Machines - These machines are used to lift the waste and dump it.These machines consists of wheels or tracks on which they move, and an arm operated physically to lift the waste.
+![21](https://user-images.githubusercontent.com/46890566/52173857-19155080-27b2-11e9-9481-6711475fcbf2.jpg)
 
 # **Cost Estimation**
 
