@@ -193,7 +193,7 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 ## **Fig 18.Sensors** [32]
 
-![Controllers](https://www.parallax.com/sites/default/files/news/S3-02.png)
+![Controllers](https://www.trossenrobotics.com/shared/images/PImages/ASS-ARBX-CMD-V2-a.jpg)
 
 ## **Fig 19.Controller** [33]
 
@@ -320,7 +320,7 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 [32].https://www.electronicshub.org/wp-content/uploads/2017/11/Types-of-Sensors-Image-2.jpg
 
-[33].https://www.parallax.com/sites/default/files/news/S3-02.png
+[33].https://www.trossenrobotics.com/shared/images/PImages/ASS-ARBX-CMD-V2-a.jpg
 
 
 
