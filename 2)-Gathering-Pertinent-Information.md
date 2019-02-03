@@ -16,6 +16,9 @@ Ocean receptacle is one of the sorts. It has gliding pail like structure associa
 
 ![Sea Bin Project](https://cdn.materialdistrict.com/wp-content/uploads/2017/12/the-seabin-project-cleans-up-the-first-marina-in-the-netherlands-01.jpg) [3]
 
+**Sea Bin Project**
+
+
 
 ## **2.Trash Wheel Project**
 
@@ -26,6 +29,9 @@ The stream's ebb and flow gives capacity to turn the water wheel, which lifts wa
 
 
 ![Trash Wheel Project](https://www.baltimorewaterfront.com/wp-content/uploads/2016/04/MTW-blog-pic-e1463409918904.jpg) [5]
+
+**Trash Wheel Project**
+
 
 ## **DIY PROJECTS**
 1. YouTube https://www.youtube.com/watch?v=BnjyILIkLBM
@@ -73,6 +79,8 @@ The primary body of the body is made of two layer Laser-Cut Clear-Acrylic sheet 
 
 
 ![Pin Diagram](https://www.engineersgarage.com/sites/default/files/RF%20Module%20Pins.jpg) [11]
+
+**Pin Diagram**
 
 This RF module involves a RF Transmitter and a RF Receiver. The transmitter/collector (Tx/Rx) combine works at a recurrence of 434 MHz. A RF transmitter gets sequential information and transmits it remotely through RF through its recieving wire associated at pin4. The transmission happens at the rate of 1Kbps - 10Kbps.The transmitted information is gotten by a RF recipient working at indistinguishable recurrence from that of the transmitter.
  
