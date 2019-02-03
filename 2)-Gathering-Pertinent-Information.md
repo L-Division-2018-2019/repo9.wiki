@@ -1,4 +1,4 @@
-Robots are machines that are customized for a particular reason. Robots are equipped for performing complex activities in a brief time period. Along these lines robots in the 21st century have brought about a transformation in the field of science, technology and innovation to influence human life to exist serenely.
+Robots are machines that are customized for a particular reason. Robots are equipped for performing complex activities in a brief time period. Along these lines robots in the 21st century have brought about a transformation in the field of science, technology and innovation to influence human life to exist
  
 A Shoreline cleaning robot is a remote-controlled machine ready to move on both wet and dry landscapes to expel garbage and other issues.This machine can be employed to give agreeable and low ecological answer for shoreline cleaning. It is quiet an eco-accommodating in light of the fact that this machine is absolutely electrically determined and doesn't utilize internal combustion motor or water powered framework. It utilizes electric straight actuators to design the working dept. parameter and to execute junk emptying activities. [1]
 
