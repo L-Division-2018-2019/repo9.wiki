@@ -229,71 +229,71 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 # **Reference:**
 
-[1].
+[1].Dronyx http://www.dronyx.com/solarino-beach-cleaner-robot/
 
-[2].
+[2].SeabinProject https://www.seabinproject.com/
 
-[3].
+[3].Material District https://cdn.materialdistrict.com/wp-content/uploads/2017/12/the-seabin-project-cleans-up-the-first-marina-in-the-netherlands-01.jpg
 
-[4].
+[4].Waterfront Partnership https://www.baltimorewaterfront.com/healthy-harbor/water-wheel/
 
-[5].
+[5].https://www.baltimorewaterfront.com/wp-content/uploads/2016/04/MTW-blog-pic-e1463409918904.jpg
 
-[6].
+[6].https://5.imimg.com/data5/TG/LU/MY-3386804/at89s52-24pu-500x500.png
 
-[7].
+[7].http://home.roboticlab.eu/en/microcontrollers
 
-[8].
+[8].https://cdn-global-hk.hobbyking.com/media/catalog/product/cache/2/image/9df78eab33525d08d6e5fb8d27136e95/legacy/catalog/26250.jpg
 
-[9].
+[9].https://en.wikipedia.org/wiki/Chassis
 
-[10].
+[10].https://www.engineersgarage.com/sites/default/files/RF%20Module.jpg
 
-[11].
+[11].https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver
 
-[12].
+[12].https://www.engineersgarage.com/sites/default/files/RF%20Module%20Pins.jpg
 
-[13].
+[13].https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg
 
-[14].
+[14].https://en.wikipedia.org/wiki/DC_motor
 
-[15].
+[15].https://www.jsumo.com/l298n-dual-motor-driver-ic-2a-5v-46v-768-84-B.jpg
 
-[16].
+[16].https://2018.robotix.in/tutorial/auto/motor_driver/
 
-[17].
+[17].https://www.edgefx.in/wp-content/uploads/2016/05/Servo-Motor-300x195.jpg
 
-[18].
+[18].https://www.edgefx.in/servo-motor-types-and-working-principle/
 
-[19].
+[19].https://electronicsforu.com/wp-contents/uploads/2016/10/Lm7805-pinout-diagram-300x238.png
 
-[20].
+[20].https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
 
-[21].
+[21].https://www.kitronik.co.uk/media/catalog/product/cache/1/image/423x423/9df78eab33525d08d6e5fb8d27136e95/2/9/2932_large_16_pin_ic_holder.jpg
 
-[22].
+[22].http://www.futureelectronics.com/en/interconnect-connectors/ic-sockets.aspx
 
-[23].
+[23].http://aopen.jp/tech/techinside/images/bluebooth3.jpg
 
-[24].
+[24].http://aopen.jp/tech/techinside/bluetooth.html
 
-[25].
+[25].https://www.islproducts.com/wp-content/uploads/Stepper-Motor-Construction.jpg
 
-[26].
+[26].https://www.islproducts.com/designnote/stepper-motor-fundamentals/
 
-[27].
+[27].https://www.arduino.cc/en/uploads/Main/ArduinoBT.jpg
 
-[28].
+[28].https://www.arduino.cc/
 
-[29].
+[29].https://therobotsource.com/3600-large_default/pre-assembled-6wd-rover-robot-chassis.jpg
 
-[30].
+[30].https://i1.wp.com/bestperformancegroup.com/wp-content/uploads/2013/10/Lynx6Coords.jpg
 
-[31].
+[31].https://www.olsenactuation.com/images/linear-actuators.jpg
 
-[32].
+[32].https://www.electronicshub.org/wp-content/uploads/2017/11/Types-of-Sensors-Image-2.jpg
 
-[33].
+[33].https://www.parallax.com/sites/default/files/news/S3-02.png
 
 
 
