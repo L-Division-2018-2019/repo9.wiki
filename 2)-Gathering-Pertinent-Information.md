@@ -221,15 +221,15 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 ![4](https://user-images.githubusercontent.com/46890566/52128826-f8d37d80-265b-11e9-99bf-ab9e1b21ca00.jpg)
 
-**5)** Supra Maxum practical shoreline upkeep: The Supra maxum is flawlessly usable for cleaning both dry and wet sand. Littler ventures that make it conceivable to keep shorelines perfectly clean by machine.
 
-
-![5](https://user-images.githubusercontent.com/46890566/52129408-721fa000-265d-11e9-88f5-1eb0a6cf23db.jpg)
-
-# **Relevant Hints and ideas **
+# **Relevant Hints and ideas**
 
 1. JCB waste handler Machines - These machines are used to lift the waste and dump it.These machines consists of wheels or tracks on which they move, and an arm operated physically to lift the waste.
 ![21](https://user-images.githubusercontent.com/46890566/52173857-19155080-27b2-11e9-9481-6711475fcbf2.jpg)
+
+2. Supra Maxum functional shoreline upkeep: The Supra maxum is faultlessly usable for cleaning both dry and wet sand. Humbler endeavors that make it possible to keep shorelines flawlessly clean by machine
+
+![5](https://user-images.githubusercontent.com/46890566/52129408-721fa000-265d-11e9-88f5-1eb0a6cf23db.jpg)
 
 # **Cost Estimation**
 
