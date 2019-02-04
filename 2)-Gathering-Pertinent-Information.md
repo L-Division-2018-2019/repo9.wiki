@@ -236,7 +236,7 @@ The essential part of a cleaning robot lies in its abilities to clean more amoun
 
 ![Track System](https://www.demco-products.com/assets/caches/images/assets/users/photo-gallery/track2-700x360.jpg)
 
-**Fig 24 Track System**
+**Fig 24 Track System [38]**
 
 Since our robot is being built to function a rover working mainly on sandy surfaces that can be either wet or dry, it is ideal to use a track system for its versatile movement. A track system is usually seen on tanks in Armed Forces and also on earth movers for providing better grip in different working conditions. As we can visually, a track system is very helpful in rugged areas and is usable in both wet and dry areas.
 
@@ -244,7 +244,7 @@ Since our robot is being built to function a rover working mainly on sandy surfa
 
 ![Wheel System](https://www.parallax.com/sites/default/files/styles/mid-sized-product/public/28962.png?itok=TmEhXwNn)
 
-**Fig 25.Wheel System**
+**Fig 25.Wheel System [39]**
 
 Beach is a place where ruggedness is rarely encountered and a track system would prove to be a waste of capital as we would hardly require such a system. Thus a regular wheel system could be used  as an alternative for providing movement. This wheel system can be made to run on motors which receive energy from the battery above thus causing no pollution.
 
@@ -252,7 +252,7 @@ Beach is a place where ruggedness is rarely encountered and a track system would
 
 ![Rake System](https://images.homedepot-static.com/productImages/4fd28d20-4c8d-4d2b-8ded-d44110146386/svn/kolpin-recreational-vehicle-accessories-lsr60-64_1000.jpg)
 
-**Fig 26.Rake System**
+**Fig 26.Rake System [40]**
 
 A rake is a simple system that we can see on earthmovers in our cities. It is a single metal sheet cut into stripes to move in mud or sand with least resistance and leave behind the unwanted stuff like sand. This could be placed at the back of our robot to bring along the left out waste along the track followed by the robot.
 
@@ -260,7 +260,7 @@ A rake is a simple system that we can see on earthmovers in our cities. It is a 
 
 ![Pick and Place robot](https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg)
 
-**Fig 27.Pick and Place robot**
+**Fig 27.Pick and Place robot [41]**
 
 Most of the waste on beaches is usually plastics, bottles and cans that have to be picked up and placed in the bin. That is why we think that our robot should have such a system that can pick up waste and place it in the bin onboard. This would involve a large number of motors and huge battery capacity.
 
@@ -268,7 +268,7 @@ Most of the waste on beaches is usually plastics, bottles and cans that have to 
 
 ![Conveyor Belt](https://5.imimg.com/data5/VB/SF/MY-9705737/belt-training-idler-500x500.jpg)
 
-**Fig 28.Conveyor Belt**
+**Fig 28.Conveyor Belt [42]**
 
 An alternative for the pick and place system's  large circuits can be the conveyer belt that can be made to just slide over the surface collecting waste and dumping it over the other side where there will be a bin. Holes can be made on the conveyer belt to make the grip of waste on the belt stronger so that it doesn't slip away from track. This is a cost effective and time saving idea but doesn't prove to be efficient in waste collecting. 
 
@@ -373,7 +373,15 @@ An alternative for the pick and place system's  large circuits can be the convey
 
 [37]. https://www.environmental-expert.com/products/solarino-sand-beach-cleaner-robot-594370
 
+[38]. 
 
+[39].
+
+[40].
+
+[41].
+
+[42].
 
 
 
