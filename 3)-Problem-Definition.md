@@ -11,18 +11,18 @@ The Government of India
 
 |SI.NO.|  Question                                 |Answer                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
-|  1  |  How the robot to be communicated |       It should be wireless                         | Objectives          
-|  2  |  Should the robot pick the garbage by moving or by stationary standing|   It should be movable                         
-|  3  |  What do you prefer between the good looking and ruggedness of the robot? |   It should be rugged                                   
-|  4  |  How do you want the robot to be built | It must be Eco-friendly                        
-|5|How do you want the robot to behave at the waste?|It must be able to collect the waste at beaches|Functions
+|  1  |  How should the robot communicate |       It should be wireless to cover good distance                      | Objectives          
+|  2  |  Should it collect waste while moving or stop where there is waste? |  It should keep moving always                         
+|  3  |  How do you want the robot to be built? | It should be aesthetically good looking and rugged so that it can move on uneven surfaces  
+|4|                    
+|5|How do you want the robot to handle the collected waste?|It must be able to collect the waste and store it |Functions
 |6|What do you want the robot to do with the collected wastes?|It must be able to store in the bin
 |7|In particular,what do you want the robot after collecting the waste?|It must alert the operator once it's full
-|8|What should be the dimension of the robot?|Its length x width x height should be less than 10cm x 10cm x 15cm|Constraints
-|9|What should be the range of operation of the robot?|It must operate within 8 meter from the controller
-|10|what should be the weight of the robot?|The weight should be less than 1.5 kg|
-|11|what amount of weight of the garbage at the beach should the robot be able to pick?|It must be able to pick waste within the range of 10-20 grams|
-|12|What should be the cost of the robot?|The cost of the robot must be less than 4000 rupees|
+|8|What should be the size of the robot?|The robot should be portable|Constraints
+|9|What should be the range of operation of the robot?|It must operate within 8 meters from the controller
+|10|what should be the weight of the robot?|The weight should be less than 2.5 kg so it is portable|
+|11|what kind garbage at the beach should the robot be able to pick?|It must be able to collect garbage of size more than 5cc and which are less than 100 grams |
+|12|What should be the cost of the robot?|The cost of the robot must be less than 4000 rupees to keep it affordable|
 
 
 # **Requirement table from the survey**
