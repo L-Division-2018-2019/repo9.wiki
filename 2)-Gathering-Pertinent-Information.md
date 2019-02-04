@@ -205,7 +205,7 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 ![3d print robot](https://user-images.githubusercontent.com/46890566/52128347-bbbabb80-265a-11e9-959b-06cefe6bd989.jpg)
 
- ** Fig 20.[34]**
+   **Fig 20.[34]**
 
 **2)** The machine is little and self-pushed The Beach cleaning works by means of a stacking roller conveying sand and flotsam and jetsam in a strainer, of the machine width, with cross development, that permits to store the trash in a container of junk gathering and drop the spotless sand. It's helpful and fits well with the clearing to be done amidst the umbrellas. Delfino is provided with two sorts of strainer, one with fine work and the other with bigger work. The motor has an oil ready framework to encourage the killing of the motor if there should be an occurrence of an absence of oil. The Beach cleaning is worked by CE standards.
 
@@ -234,7 +234,7 @@ The essential part of a cleaning robot lies in its abilities to clean more amoun
 
 # **1)Track System.**
 
-Since our robot is being built to function a rover working mainly on sandy surfaces that can be either wet or dry, it is ideal to use a track system for its versatile movement. A track system is usually seen on tanks in Armed Forces and also on earthmovers for providing better grip in different working conditions. As we can visually, a track system is very helpful in rugged areas and is usable  in both wet and dry areas.
+Since our robot is being built to function a rover working mainly on sandy surfaces that can be either wet or dry, it is ideal to use a track system for its versatile movement. A track system is usually seen on tanks in Armed Forces and also on earth movers for providing better grip in different working conditions. As we can visually, a track system is very helpful in rugged areas and is usable  in both wet and dry areas.
 
 # **2)Wheel System.**
 
