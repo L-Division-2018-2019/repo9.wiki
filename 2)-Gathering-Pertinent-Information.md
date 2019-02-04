@@ -205,23 +205,27 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 
 ![3d print robot](https://user-images.githubusercontent.com/46890566/52128347-bbbabb80-265a-11e9-959b-06cefe6bd989.jpg)
 
-  Fig 20.[34]
+ ** Fig 20.[34]**
 
-**2)** The machine is little and self-pushed The Beach cleaning works by means of a stacking roller conveying sand and flotsam and jetsam in a strainer, of the machine width, with cross development, that permits to store the trash in a container of junk gathering and drop the spotless sand. It's helpful and fits well with the clearing to be done amidst the umbrellas. Delfino is provided with two sorts of strainer, one with fine work and the other with bigger work. The motor has an oil ready framework to encourage the killing of the motor if there should be an occurrence of an absence of oil. The Beach cleaning is worked by CE standards.[35]
+**2)** The machine is little and self-pushed The Beach cleaning works by means of a stacking roller conveying sand and flotsam and jetsam in a strainer, of the machine width, with cross development, that permits to store the trash in a container of junk gathering and drop the spotless sand. It's helpful and fits well with the clearing to be done amidst the umbrellas. Delfino is provided with two sorts of strainer, one with fine work and the other with bigger work. The motor has an oil ready framework to encourage the killing of the motor if there should be an occurrence of an absence of oil. The Beach cleaning is worked by CE standards.
 
  
 ![delfino](https://user-images.githubusercontent.com/46890566/52129122-be1e1500-265c-11e9-9a04-b4b7a6a013e8.jpg)
+
+   **Fig 21.[35]**
 
 **3)** New self-pushed shoreline cleaner perfect for cleaning the shoreline and for cleaning a few sandy territories, for example, fortifications of the fairways, riding stables, race tracks, play areas, shoreline volleyball court.Increased footing with sand tires, or elastic crawler Eco Beach isn't just a perfect shoreline, yet an extraordinary help to numerous different arrangements, shaper bar, Mowers, Flail, Blade Runner, Rollerblade, snow sharp edge, Snow turbine, and sweeper. This makes Eco shoreline a machine of the largest amount, and with one of a kind execution in its sort, while being reduced and simple to deal with. The machine conforms to CE directions.
 
 
 ![3](https://user-images.githubusercontent.com/46890566/52128748-c9247580-265b-11e9-87bb-fa1b9590eacb.jpg)
-   Fig 21.[36]
+  
+ **Fig 22.[36]**
 
 **4)** The wide coordinated track serves to improving the footing framework execution both on wet and dry sandy landscapes by giving a decent buoyancy in any circumstance. It is quiet and eco-accommodating on the grounds that Solarino Beach Cleaner Robot is absolutely electrically determined and does not utilize inner ignition motors or water driven frameworks; it utilizes electric direct actuators to arrange the working-profundity parameter and to execute garbage emptying tasks. Solarino Beach Cleaner Robot is a hearty followed shoreline cleaning machine dependent on two electric engines and controlled by completely disconnected AGM batteries and a sun powered board. Its undercarriage depends on high caliber 100% normal elastic tracks ready to offer a brilliant grasp activity even on wet sandy surfaces. Solarino Sand Beach Cleaner Robot is a finished answer for every one of your needs: it accompanies a helpful electric sand rake which enables the robot to get all green growth, ocean growth and refuse which are generally present on the foreshore.
 
 ![4](https://user-images.githubusercontent.com/46890566/52128826-f8d37d80-265b-11e9-99bf-ab9e1b21ca00.jpg)
-   Fig 22.[37]
+  
+ **Fig 23.[37]**
 
 # **Relevant Ideas and Hints**
 
