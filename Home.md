@@ -1,11 +1,11 @@
-# **Welcome to team 9's exploration project**
+# **Welcome to Team 9's Exploration Project**
 
 ## **Team Members**
 
-Sambhav
+Sambhav Jain
 
-Rajat
+Rajat Patil
 
-Samarth
+Samarth R.
 
-Akshay
+Akshay Malvade
