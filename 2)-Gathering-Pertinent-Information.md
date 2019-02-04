@@ -225,27 +225,27 @@ Arduino board is an open-source stage used to make hardware ventures. It compris
 # **Relevant Ideas and Hints**
 
 
-               The essential part of a cleaning robot lies in its abilities to clean more amount of waste from a surface in a limited time. The following are our ideas as to how our Beach Cleaning Robot should function. These ideas have been obtained after careful observations made from the Internet.
+The essential part of a cleaning robot lies in its abilities to clean more amount of waste from a surface in a limited time. The following are our ideas as to how our Beach Cleaning Robot should function. These ideas have been obtained after careful observations made from the Internet.
 
 # **1)Track System.**
 
-             Since our robot is being built to function a rover working mainly on sandy surfaces that can be either wet or dry, it is ideal to use a track system for its versatile movement. A track system is usually seen on tanks in Armed Forces and also on earthmovers for providing better grip in different working conditions. As we can visually, a track system is very helpful in rugged areas and is usable  in both wet and dry areas.
+Since our robot is being built to function a rover working mainly on sandy surfaces that can be either wet or dry, it is ideal to use a track system for its versatile movement. A track system is usually seen on tanks in Armed Forces and also on earthmovers for providing better grip in different working conditions. As we can visually, a track system is very helpful in rugged areas and is usable  in both wet and dry areas.
 
 # **2)Wheel System.**
 
-             Beach is a place where ruggedness is rarely encountered and a track system would prove to be a waste of capital as we would hardly require such a system. Thus a regular wheel system could be used  as an alternative for providing movement. This wheel system can be made to run on motors which receive energy from the battery above thus causing no pollution.
+Beach is a place where ruggedness is rarely encountered and a track system would prove to be a waste of capital as we would hardly require such a system. Thus a regular wheel system could be used  as an alternative for providing movement. This wheel system can be made to run on motors which receive energy from the battery above thus causing no pollution.
 
 # **3) Rake System.**
 
-               A rake is a simple system that we can see on earthmovers in our cities. It is a single metal sheet cut into stripes to move in mud or sand with least resistance and leave behind the unwanted stuff like sand. This could be placed at the back of our robot to bring along the left out waste along the track followed by the robot.
+A rake is a simple system that we can see on earthmovers in our cities. It is a single metal sheet cut into stripes to move in mud or sand with least resistance and leave behind the unwanted stuff like sand. This could be placed at the back of our robot to bring along the left out waste along the track followed by the robot.
 
 # **4)Pick and Place Hand System.**
 
-                  Most of the waste on beaches is usually plastics, bottles and cans that have to be picked up and placed in the bin. That is why we think that our robot should have such a system that can pick up waste and place it in the bin onboard. This would involve a large number of motors and huge battery capacity.
+Most of the waste on beaches is usually plastics, bottles and cans that have to be picked up and placed in the bin. That is why we think that our robot should have such a system that can pick up waste and place it in the bin onboard. This would involve a large number of motors and huge battery capacity.
 
 # **5) Conveyer Belt System.**
 
-                   An alternative for the pick and place system's  large circuits can be the conveyer belt that can be made to just slide over the surface collecting waste and dumping it over the other side where there will be a bin. Holes can be made on the conveyer belt to make the grip of waste on the belt stronger so that it doesn't slip away from track. This is a cost effective and time saving idea but doesn't prove to be efficient in waste collecting. 
+An alternative for the pick and place system's  large circuits can be the conveyer belt that can be made to just slide over the surface collecting waste and dumping it over the other side where there will be a bin. Holes can be made on the conveyer belt to make the grip of waste on the belt stronger so that it doesn't slip away from track. This is a cost effective and time saving idea but doesn't prove to be efficient in waste collecting. 
 
 
 
