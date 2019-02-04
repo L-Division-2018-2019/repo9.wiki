@@ -26,7 +26,7 @@ The wide coordinated track serves to improving the footing framework execution b
 
 ![4](https://user-images.githubusercontent.com/46890566/52128826-f8d37d80-265b-11e9-99bf-ab9e1b21ca00.jpg)
 
-**Fig. Solarino Beach Cleaner**
+**Fig. Solarino Beach Cleaner [37]**
   
 
 
