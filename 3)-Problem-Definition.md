@@ -1,5 +1,5 @@
 # **Designers**
-  Akshay,Samarth,Sambhav,Rajat
+  Akshay, Samarth, Sambhav, Rajat
 
 # **Client**
 Mr.Kaushik
