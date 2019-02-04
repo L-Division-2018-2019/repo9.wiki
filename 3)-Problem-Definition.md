@@ -15,9 +15,9 @@ The Government of India
 |  2  |  Should the robot pick the garbage by moving or by stationary standing|   It should be movable                         
 |  3  |  What do you prefer between the good looking and ruggedness of the robot? |   It should be rugged                                   
 |  4  |  How do you want the robot to be built | It must be Eco-friendly                        
-|5|How do you want the robot to behave at the waste?|It must be able to collect the waste|Functions
+|5|How do you want the robot to behave at the waste?|It must be able to collect the waste at beaches|Functions
 |6|What do you want the robot to do with the collected wastes?|It must be able to store in the bin until it is full
-|7|In particular,Where do you want the robot to clean the waste at beaches?|It must collect waste on beaches
+|7|In particular,what do you want the robot after collecting the waste?|It must alert the operator once it's full
 |8|What should be the dimension of the robot?|Its length x width x height should be less than 10cm x 10cm x 15cm|Constraints
 |9|What should be the range of operation of the robot?|It must operate within 8 meter from the controller
 |10|what should be the weight of the robot?|The weight should be less than 1.5 kg|
