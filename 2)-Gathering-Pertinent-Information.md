@@ -373,15 +373,19 @@ An alternative for the pick and place system's  large circuits can be the convey
 
 [37]. https://www.environmental-expert.com/products/solarino-sand-beach-cleaner-robot-594370
 
-[38]. 
+[38]. https://www.demco-products.com/assets/caches/images/assets/users/photo-gallery/track2-700x360.jpg)
 
-[39].
 
-[40].
+[39].https://www.parallax.com/sites/default/files/styles/mid-sized-product/public/28962.png?itok=TmEhXwNn)
 
-[41].
 
-[42].
+[40].https://images.homedepot-static.com/productImages/4fd28d20-4c8d-4d2b-8ded-d44110146386/svn/kolpin-recreational-vehicle-accessories-lsr60-64_1000.jpg
+
+[41].https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg)
+
+
+[42].https://5.imimg.com/data5/VB/SF/MY-9705737/belt-training-idler-500x500.jpg)
+
 
 
 
