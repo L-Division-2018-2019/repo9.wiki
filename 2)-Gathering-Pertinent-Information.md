@@ -6,6 +6,9 @@ Water is an essential requirement for our survival and henceforth it ought to be
 
 Without proper garbage disposal facility, the act of dumping trash into close-by water bodies has turned out to be very regular as of late and has presented long haul negative effects both on biodiversity of the region and just as on the neighborhood condition.
 
+# **Sources**
+
+We have searched online through some of the websites such as youtube, wikipedia and gone through various articles.
 
 # **Existing solution to the problem**
 
