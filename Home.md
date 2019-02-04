@@ -8,4 +8,4 @@ Rajat Patil
 
 Samarth R.
 
-Akshay Malvade
+Akshay Malavade
