@@ -14,12 +14,12 @@ The Government of India
 |  1  |  How should the robot be communicated |       It should be wireless to cover good distance                      | Objectives          
 |  2  |  Should it collect waste while moving or stop where there is waste? |  It should keep moving always                         
 |  3  |  How do you want the robot to be built? | It should be aesthetically good looking and rugged so that it can move on uneven surfaces  
-|4|                    
-|5|How do you want the robot to handle the collected waste?|It must be able to collect the waste |Functions
+|4| How safe should the robot be?|It must be shock proof |                 
+|5|What do you want the robot to do when the power is low? |The robot must alter the user|Functions
 |6|What do you want the robot to do with the collected wastes?|It must be able to store in the bin
 |7|In particular,what do you want the robot after collecting the waste?|It must alert the operator once it's full
-|8|What should be the size of the robot?||Constraints
-|9|What should be the range of operation of the robot?|It must operate within 20 meters from the controller
+|8|What should be the size of the robot?|The size should not exceed 15 cm x 15 cm x 15 cm |Constraints
+|9|What should be the range of operation of the robot?|It must operate within 20 meters from the controller|
 |10|what should be the weight of the robot?|The weight should be nearly 2.5kg so it is portable|
 |11|what kind garbage at the beach should the robot be able to pick?|It must be able to collect garbage of size more than 5cc and which are less than 100 grams |
 |12|What should be the cost of the robot?|The cost of the robot must be less than 4000 rupees to keep it affordable|
