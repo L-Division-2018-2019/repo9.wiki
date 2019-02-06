@@ -11,11 +11,11 @@ The Government of India
 
 |SI.NO.|  Question                                 |Answer                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
-|  1  |  How should the robot be communicated |       It should be wireless to cover good distance                      | Objectives          
+|  1  |  Should the robot be full or semi automatic? |     It should be fully automatic                        | Objectives          
 |  2  |  Should it collect waste while moving or stop where there is waste? |  It should keep moving always                         
-|  3  |  How do you want the robot to be built? | It should be aesthetically good looking and rugged so that it can move on uneven surfaces  
-|4| How safe should the robot be?|It must be shock proof |                 
-|5|What do you want the robot to do when the power is low? |The robot must alter the user|Functions
+|  3  |  How do you want the robot to be built? | It should be attractive |
+|4| How safe should the robot be?| It should be shock proof |                 
+|5|What do you want the robot to do when the power is low? |The robot must alert the user|Functions
 |6|What do you want the robot to do with the collected wastes?|It must be able to store in the bin
 |7|In particular,what do you want the robot after collecting the waste?|It must alert the operator once it's full
 |8|What should be the size of the robot?|The size should not exceed 15 cm x 15 cm x 15 cm |Constraints
