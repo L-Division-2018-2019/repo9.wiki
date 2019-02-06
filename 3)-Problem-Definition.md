@@ -20,75 +20,78 @@ The Government of India
 |7|In particular,what do you want the robot after collecting the waste?|It must alert the operator once it's full
 |8|What should be the size of the robot?|The size should not exceed 15 cm x 15 cm x 15 cm |Constraints
 |9|What should be the range of operation of the robot?|It must operate within 20 meters from the controller|
-|10|what should be the weight of the robot?|The weight should be nearly 2.5kg so it is portable|
-|11|what kind garbage at the beach should the robot be able to pick?|It must be able to collect garbage of size more than 5cc and which are less than 100 grams |
+|10|what should be the weight of the robot?|The weight should be less than 2.5 kg so it is portable|
+|11|what kind garbage at the beach should the robot be able to pick?|It must be able to collect garbage of size more than 5 cc and which are less than 100 grams |
 |12|What should be the cost of the robot?|The cost of the robot must be less than 4000 rupees to keep it affordable|
 
 
 # **Requirement table from the survey**
 |Observation                 |Requirement                       |
 |----------------------------|----------------------------------|
-|Based on weight of the garbage the robot could pick|Robot should be capable of lifting garbage weighing 10-20 grams|
+|Based on weight of the garbage the robot could pick|Robot should be capable of collecting garbage less than 5 cc and less than 100 gram|
 |Based on client's Budget|The cost of the robot should be within the limit of 4000 rupees|
-|Based on types of garbage picked by the robot|The robot should be capable of distinguishing between dry and wet waste and putting it in the respective bin|
-|Based on client's operating need|Robot must communicate within 8 meter from the controller|
-|Based on client's expectation|The robot should weigh less than 1.5 kg|
+|Based on garbage picked by the robot|The robot should collect garbage ,store in the bin and alter once its full|
+|Based on client's operating need|Robot must communicate within  20 meter from the controller|
+|Based on client's expectation|The robot should weigh less than 2.5 kg|
 
 
 # **Priority Comparison Chart (PCC)**
 
-|       | Rugged |Locomotive|User friendly| Wireless |Appearance |Score|
-|-------|--------|----------|-------------|----------|-----------|-----|
-|rugged|x|0|0|1|1|2|
-|Locomotive|1|x|1|1|1|4|
-|User friendly |0|0|x|0|0|0|
-|wireless|1|0|1|x|1|3
-|appearance|0|0|1|0|x|1|
+|       | Aesthetically good looking and Rugged |Locomotive|Shock proof| Wireless|Score|
+|-------|------------------|-------------|----------|-----------|-----|
+|Aesthetically good looking and Rugged|x|0|0|0|0|
+|Locomotive|1|x|1|0|2|
+|Shock proof |1|0|x|0|1
+|wireless|1|1|1|x|3|
+
 
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
 
-•LOCOMOTIVE
+Wireless
 
-•WIRELESS
+Locomotive
 
-•RUGGED
+Shock Proof
 
-•APPEARANCE
+Aesthetically good looking and rugged
 
-•USER FRIENDLY
+
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-Design a locomotive beach cleaning robot which should be wireless and rugged in nature. It should be aesthetically pleasing and user friendly (Eco friendly).
+Design a wireless locomotive beach cleaning robot which must be shock proof and aesthetically good looking with rugged in nature.
 
 ### **Constraints**
 
 •	Budget – less than 4000 rupees
 
-•	Range of operation- Within 8 m from the controller
+•	Range of operation- Within 20 m from the controller
 
-•	Weight of the robot-less than 1.5 kg
+•	Weight of the robot-less than 2.5 kg
 
-•	Dimensions – height x length x width should not exceed 15 cm x 10 cm x 10 cm
+•	Dimensions – height x length x width should not exceed 15 cm x 15 cm x 15 cm
 
-•	Weight of garbage the robot an pick- within 10-20 gram
+•	Weight of garbage the robot an pick- within 100-150 gram
 
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
-Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller
+Design a wireless locomotive beach cleaning robot which must be shock proof and aesthetically good looking with rugged in nature. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 2.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 100-150 gram and are more than 5 cc. The height, length and width of robot shouldn’t exceed 15cmx15cmx15cm respectively and can be operated within 20 meter from the controller
 
 ### **Functions**
 
 
 •	Must be able to collect the garbage at the beach
 
-•	Must be able to dump the collected garbage and dump in the bin until its full
+•	Must be able to dump the collected garbage and alert when its full
+
+•      Must be able to alert the user when power is low
 
 
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller. The robot should be able to operate on beach, by collecting the garbage and dumping in the bin until its full
+Design a wireless locomotive beach cleaning robot which must be shock proof and aesthetically good looking with rugged in nature. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 2.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 100-150 gram and are more than 5 cc. The height, length and width of robot shouldn’t exceed 15cmx15cmx15cm respectively and can be operated within 20 meter from the controller.it must collect the garbage at the beaches, and dump in the bin by alerting when its full, and also should be able to alert when power is low. 
+
 
 
 
