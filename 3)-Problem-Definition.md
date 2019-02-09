@@ -1,8 +1,8 @@
 # **Designers**
-  Akshay, Samarth, Sambhav, Rajat
+  Akshay, Samarth, Sambhav, and Rajat
 
 # **Client**
-Mr.Kaushik
+Mr. Kaushik
 
 
 # **Users**
@@ -11,28 +11,28 @@ The Government of India
 
 |SI.NO.|  Question                                 |Answer                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
-|  1  |  Should the robot be full or semi automatic? |     It should be fully automatic                        | Objectives          
-|  2  |  Should it collect waste while moving or stop where there is waste? |  It should keep moving always                         
-|  3  |  How do you want the robot to be built? | It should be attractive |
-|4| How safe should the robot be?| It should be shock proof |                 
+|  1  |  Should the robot be fully automatic or remote controlled? |     Fully automatic                        | Objectives          
+|  2  |  Should it collect waste while moving or stop when there is waste to collect? |  Keep moving at all times                       
+|  3  |  How do you want the robot to be built? | It should be attractive and able to withstand ruggedness |
+|4| How safe should the robot be?| Make it to be insulated |                 
 |5|What do you want the robot to do when the power is low? |The robot must alert the user|Functions
-|6|What do you want the robot to do with the collected wastes?|It must be able to store in the bin
-|7|In particular,what do you want the robot after collecting the waste?|It must alert the operator once it's full
-|8|What should be the size of the robot?|The size should not exceed 15 cm x 15 cm x 15 cm |Constraints
-|9|What should be the range of operation of the robot?|It must operate within 20 meters from the controller|
-|10|what should be the weight of the robot?|The weight should be less than 2.5 kg so it is portable|
-|11|what kind garbage at the beach should the robot be able to pick?|It must be able to collect garbage of size more than 5 cc and which are less than 100 grams |
-|12|What should be the cost of the robot?|The cost of the robot must be less than 4000 rupees to keep it affordable|
+|6|What do you want the robot to do with the collected wastes?|Store it in the onboard bin
+|7|In particular, what do you want the robot to do after collecting the waste?|Must alert the operator once it is full
+|8|What should be the size of the robot?|Make it similar in size to a 15-inch laptop |Constraints
+|9|What do you want the range of the robot to be?|It must operate within 20 meters from the controller!!!!!!!!!!!!!!|
+|10|what should be the weight of the robot?|Keep it low so that it is portable|
+|11|what kind of garbage at the beach should the robot be able to pick?|It must be able to collect garbage around the size of a soft drink can |
+|12|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the protype stage|
 
 
 # **Requirement table from the survey**
 |Observation                 |Requirement                       |
 |----------------------------|----------------------------------|
-|Based on weight of the garbage the robot could pick|Robot should be capable of collecting garbage less than 5 cc and less than 100 gram|
-|Based on client's Budget|The cost of the robot should be within the limit of 4000 rupees|
-|Based on garbage picked by the robot|The robot should collect garbage ,store in the bin and alter once its full|
-|Based on client's operating need|Robot must communicate within  20 meter from the controller|
-|Based on client's expectation|The robot should weigh less than 2.5 kg|
+|Based on the weight of garbage the robot can pick|Robot should be capable of collecting garbage around 150-200 grams|
+|Based on the client's budget|The cost of the robot should be within Rs.5000|
+|Based on garbage picked by the robot|The robot should collect garbage, store in the bin and alert once it is full|
+|Based on the client's operating need|Robot must communicate within  20 meters from the controller!!!!!!!!!!!!1|
+|Based on the client's expectations|The robot should have low weight|
 
 
 # **Priority Comparison Chart (PCC)**
