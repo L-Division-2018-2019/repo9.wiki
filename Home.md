@@ -4,7 +4,7 @@
 
 Sambhav Jain
 
-Rajat Patil
+Rajat G. Patil
 
 Samarth R.
 
