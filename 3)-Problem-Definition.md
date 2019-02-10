@@ -9,7 +9,7 @@ Mr. Kaushik
 The Government of India, Coast Guards at Beaches
 
 
-|SI.NO.|  Question                                 |Answer                                           |  Category      |
+|SI.NO.|  Question's Asked                                 | Client's Answers                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
 |  1  |  Should the robot be fully automatic or remote controlled? |     Fully automatic.                       | Objectives          
 |  2  |  Should it collect waste while moving or stop when there is waste to collect? |Must keep moving at all times.|                       
