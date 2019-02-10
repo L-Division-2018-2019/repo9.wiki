@@ -12,7 +12,7 @@ We have searched online through some of the websites such as youtube, wikipedia 
 
 # **Existing solution to the problem**
 
-## **1. SeaBin project**
+## **1. SeaBin Project**
 
 Many existing arrangements have much human obstruction which isn't anything but difficult to utilize. 
 Ocean receptacle is one of the sorts. It has gliding pail like structure associated with a siphon. The inward piece of container is secured with filter bag. It takes in water alongside squanders; water goes through to the siphon and after that to the water source. Squanders are gathered clinched and should be arranged off. The fundamental weaknesses are stationary item and not versatile. It must be utilized to clean at the banks of the waterway yet not far from it. [2]
@@ -21,8 +21,8 @@ Ocean receptacle is one of the sorts. It has gliding pail like structure associa
 
 **Fig 1.Sea Bin Project** [3]
 
-# **2.Solarino Beach cleaner**
-The wide coordinated track serves to improving the footing framework execution both on wet and dry sandy landscapes by giving a decent buoyancy in any circumstance. It is quiet and eco-accommodating on the grounds that Solarino Beach Cleaner Robot is absolutely electrically determined and does not utilize inner ignition motors or water driven frameworks; it utilizes electric direct actuators to arrange the working-profundity parameter and to execute garbage emptying tasks. Solarino Beach Cleaner Robot is a hearty followed shoreline cleaning machine dependent on two electric engines and controlled by completely disconnected AGM batteries and a sun powered board. Its undercarriage depends on high caliber 100% normal elastic tracks ready to offer a brilliant grasp activity even on wet sandy surfaces. Solarino Sand Beach Cleaner Robot is a finished answer for every one of your needs: it accompanies a helpful electric sand rake which enables the robot to get all green growth, ocean growth and refuse which are generally present on the foreshore.
+# **2.Solarino Beach Cleaning Project**
+The wide coordinated track serves to improving the footing framework execution both on wet and dry sandy landscapes by giving a decent buoyancy in any circumstance. It is quiet and eco-accommodating on the grounds that Solarino Beach Cleaner Robot is absolutely electrically determined and does not utilize inner ignition motors or water driven frameworks; it utilizes electric direct actuators to arrange the working-profundity parameter and to execute garbage emptying tasks. Solarino Beach Cleaner Robot is a hearty followed shoreline cleaning machine dependent on two electric engines and controlled by completely disconnected AGM batteries and a sun-powered board. Its undercarriage depends on high caliber 100% normal elastic tracks ready to offer a brilliant grasp activity even on wet sandy surfaces. Solarino Sand Beach Cleaner Robot is a finished answer for every one of your needs: it accompanies a helpful electric sand rake which enables the robot to get all green growth, ocean growth and refuse which are generally present on the foreshore.
 
 ![4](https://user-images.githubusercontent.com/46890566/52128826-f8d37d80-265b-11e9-99bf-ab9e1b21ca00.jpg)
 
