@@ -1,6 +1,6 @@
-# **Welcome to Team 9's Exploration Project**
+# **Team 5's Eng. Exploration Project**
 
-## **Team Members**
+## **Members**
 
 Sambhav Jain
 
