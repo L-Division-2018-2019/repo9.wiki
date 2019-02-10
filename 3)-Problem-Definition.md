@@ -23,26 +23,27 @@ The Government of India
 |10|What should be the weight of the robot?|Keep it low so that it is portable.|
 |11|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
 |12|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
-|13|Do you want it to have compartments for various wastes ?| Yes, one for plastic, one for glass, one for paper, and another for wet wastes.|
+|13|Do you want it to have compartments for various wastes ?| Yes, one for plastic, one for glass, one for paper, and another for wet wastes like clothes,etc..|
+|14|Do you want it to be completely silent or have an alarm on board ?| Yes, people should know that it s approaching and be ready to dump their wastes.
 
 # **Requirement table from the survey**
 |Observation                 |Requirement                       |
 |----------------------------|----------------------------------|
-|Based on the weight of garbage the robot can pick|Robot should be capable of collecting garbage around 150-200 grams|
-|Based on the client's budget|The cost of the robot should be within Rs.5000|
-|Based on garbage picked by the robot|The robot should collect garbage, store in the bin and alert once it is full|
-|Based on the client's operating need|Robot must communicate within  20 meters from the controller!!!!!!!!!!!!1|
-|Based on the client's expectations|The robot should have low weight|
+|Based on the weight of garbage the robot can pick|Robot should be capable of carrying garbage around 150-200 grams.|
+|Based on the client's budget|The cost of the robot should be within Rs.5000.|
+|Based on garbage picked by the robot|The robot should collect garbage, store in the bin and alert once it is full.|
+|Based on the client's operating need|The robot should have compartments for all types of wastes.|
+|Based on the client's expectations|The robot should be low on weight.|
 
 
 # **Priority Comparison Chart (PCC)**
 
-|       | Aesthetically good looking and Rugged |Locomotive|Shock proof| Wireless|Score|
+|       |Attractiveness & toughness|Locomotive|Insulation|Wireless|Score|
 |-------|------------------|-------------|----------|-----------|-----|
-|Aesthetically good looking and Rugged|x|0|0|0|0|
+|Attractiveness & toughness|x|0|0|0|0|
 |Locomotive|1|x|1|0|2|
-|Shock proof |1|0|x|0|1
-|wireless|1|1|1|x|3|
+|Insulation|1|0|x|0|1
+|Wireless|1|1|1|x|3|
 
 
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
@@ -51,51 +52,45 @@ Wireless
 
 Locomotive
 
-Shock Proof
+Insulation
 
-Aesthetically good looking and rugged
+Attractiveness & toughness
 
 
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-Design a wireless locomotive beach cleaning robot which must be shock proof and aesthetically good looking with rugged in nature.
+To design a wireless(automatic) beach cleaning robot that acts as a locomotive which is insulated to prevent passage of current while maintaining its attractive look and toughness.
 
 ### **Constraints**
 
-•	Budget – less than 4000 rupees
+•	Budget – Around Rs.5000.
 
-•	Range of operation- Within 20 m from the controller
+•	Weight of the robot- Low(considering components onboard-5kgs.).
 
-•	Weight of the robot-less than 2.5 kg
+•	Dimensions – Similar to that of a 15-inch personal computer.
 
-•	Dimensions – height x length x width should not exceed 15 cm x 15 cm x 15 cm
-
-•	Weight of garbage the robot an pick- within 100-150 gram
+•	The weight of garbage the robot can pick- within 150-200 grams.
 
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
-Design a wireless locomotive beach cleaning robot which must be shock proof and aesthetically good looking with rugged in nature. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 2.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 100-150 gram and are more than 5 cc. The height, length and width of robot shouldn’t exceed 15cmx15cmx15cm respectively and can be operated within 20 meter from the controller
+
+To design a wireless(automatic)beach cleaning robot that acts as a locomotive which is insulated to prevent passage of current while maintaining its attractive look and toughness with a budget of around only Rs. 5000, but also keeping its weight significantly low and making it fit into the dimensions of a mere 15-inch laptop while making it able to carry loads of about 200g.
 
 ### **Functions**
 
 
-•	Must be able to collect the garbage at the beach
+•   Must emit a sound to alert people of its presence.
 
-•	Must be able to dump the collected garbage and alert when its full
+•   Must alert coast guard when the onboard bin is full.
 
-•      Must be able to alert the user when power is low
+•   Must alert coast guard when power is low.
 
 
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design a wireless locomotive beach cleaning robot which must be shock proof and aesthetically good looking with rugged in nature. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 2.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 100-150 gram and are more than 5 cc. The height, length and width of robot shouldn’t exceed 15cmx15cmx15cm respectively and can be operated within 20 meter from the controller.it must collect the garbage at the beaches, and dump in the bin by alerting when its full, and also should be able to alert when power is low. 
-
-
-
-
-
+To design a wireless(automatic)beach cleaning robot that acts as a locomotive which is insulated to prevent passage of current while maintaining its attractive look and toughness with a budget of around only Rs. 5000, but also keeping its weight significantly low and making it fit into the dimensions of a mere 15-inch laptop while making it able to carry loads of about 200g. It should emit a particular sound for people to be aware of its approach and alert the coast guards on multiple occasions like when bin is full or it is running on low power.
 
 
 
