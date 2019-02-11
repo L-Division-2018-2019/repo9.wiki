@@ -86,9 +86,10 @@ Design an automatic movable beach cleaning robot which is shockproof and attract
 ### **Functions**
 
 
-•   Must emit a sound to alert people of its presence.
+•   Must be able to alert people of its presence.
 
-•   Must alert coast guard when the onboard bin is full.
+•   Alert the user when power is low
+
 
 •   Must alert coast guard when power is low.
 
