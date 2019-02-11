@@ -23,8 +23,8 @@ The Government of India, Coast Guards at Beaches
 |10|How should the robot move on the beach?| It must move on a specified track|
 |11|What should the robot do when the bin is full with trash?| It should come back to its original place|
 |12|What must the robot do when it collects the waste?| It must motivate people|
-|13|What should be the size of the robot?|Must not exceed a 15-inch laptop's dimensions. |Constraints
-|14|What about its speed ?|speed must be less than 5km/hr|
+|13|What should be the size of the robot?|Must not exceed a 15x10x10-inch.|Constraints
+|14|What about its speed ?|speed must be less than 0.5m/s|
 |15|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
 |16|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
 |17|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
@@ -36,27 +36,24 @@ The Government of India, Coast Guards at Beaches
 |Based on the weight of garbage the robot can pick|Robot should be capable of carrying garbage around 150-200 grams.|
 |Based on the client's budget|The cost of the robot should be within Rs.5000.|
 |Based on garbage picked by the robot|The robot should collect garbage, and store in bin and alert once it is full.|
-|Based on the client's operating sped of the robot|The robot should move less than 5km/hr.|
+|Based on the client's operating sped of the robot|The robot should move less than 0.5m/s.|
 |Based on the client's expectations|The robot should be less than 5kg on weight.|
 
 
 # **Priority Comparison Chart (PCC)**
 
-|       |Attractiveness|Movable|Shockproof|Automatic|Score|
-|-------|------------------|-------------|----------|--------|------|
-|Attractiveness|x|0|0|0|0|
-|Movable|1|x|1|0|2|
-|Shockproof|1|0|x|0|1
-|Automatic|1|1|1|x|3|
+|       |Attractiveness|locomotive|Automatic|Score|
+|-------|------------------|-------------|----------|--------|
+|Attractiveness|x|0|0|0|
+|locomotive|0|x|1|1|
+|Automatic|1|1|x|2|
 
 
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
 
 Automatic
 
-Movable
-
-Shockproof
+Locomotive
 
 Attractiveness
 
@@ -64,24 +61,24 @@ Attractiveness
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-Design an automatic movable beach cleaning robot which is shockproof and attractive to look at
+Design an automatic and attractive beach cleaning robot.
 
 ### **Constraints**
 
 •	Budget – Less than Rs.5000.
 
-•	Weight of the robot- Less than 5Kg(considering components onboard-5kgs.).
+•	Weight of the robot- Less than 5Kg(considering components on board-5kgs.).
 
-•	Dimensions – Less than 15x15x15 inch
+•	Dimensions – Less than 15x10x10 inch
 
 •	The weight of garbage the robot can pick- within 150-200 grams.
 
-• Speed of the robot-Less than 5Km/hr
+• Speed of the robot-Less than 0.5m/s
 
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
 
-Design an automatic movable beach cleaning robot which is shockproof and attractive to look at.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x15x15 inch and should be able to pick the garbage of size to and weight less than 150-200 grams,and it's speed must be less than 5km/hr
+Design an attractive and  automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.5m/s.
 
 ### **Functions**
 
@@ -94,7 +91,7 @@ Design an automatic movable beach cleaning robot which is shockproof and attract
 
 •   Must be able to alert the operator once the bin is full
 
-•   Must be able to move in different direction when it comes across obstacles
+•   Must be able to change its path when it encounters an obstacle.
 
 •  Must motivate the people when it collects the garbage
 
@@ -109,8 +106,8 @@ Design an automatic movable beach cleaning robot which is shockproof and attract
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an automatic movable beach cleaning robot which is shockproof and attractive to look at.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x15x15 inch and should be able to pick the garbage of size to and weight less than 150-200 grams,and it's speed must be less than 5km/hr it Must be able to alert people of its presence.
-And also Alert the user when power is low it Must be able to store the collected garbage into bin and alert the operator once the bin is full it Must move in different direction when it comes across obstacles it Must be motivatating to the people when it collects the garbage it Must move in specific track and comeback after the work is over
+Design an attractive and automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to collect the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.5m/s it must be able to alert people of its presence.
+And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full it must change its path on encountering an obstacle, it must be motivating to the people when it collects the garbage and it must move in specific track and comeback after the work is over.
 
 
 
