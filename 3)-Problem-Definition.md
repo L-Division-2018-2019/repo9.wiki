@@ -24,7 +24,7 @@ The Government of India, Coast Guards at Beaches
 |11|What should the robot do when the bin is full with trash?| It should come back to its original place|
 |12|What must the robot do when it collects the waste?| It must motivate people|
 |13|What should be the size of the robot?|Must not exceed a 15x10x10-inch.|Constraints
-|14|What about its speed ?|speed must be less than 0.5m/s|
+|14|What about its speed ?|speed must be less than 0.1m/s|
 |15|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
 |16|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
 |17|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
@@ -36,7 +36,7 @@ The Government of India, Coast Guards at Beaches
 |Based on the weight of garbage the robot can pick|Robot should be capable of carrying garbage around 150-200 grams.|
 |Based on the client's budget|The cost of the robot should be within Rs.5000.|
 |Based on garbage picked by the robot|The robot should collect garbage, and store in bin and alert once it is full.|
-|Based on the client's operating sped of the robot|The robot should move less than 0.5m/s.|
+|Based on the client's operating sped of the robot|The robot should move less than 0.1m/s.|
 |Based on the client's expectations|The robot should be less than 5kg on weight.|
 
 
@@ -73,12 +73,12 @@ Design an automatic and attractive beach cleaning robot.
 
 •	The weight of garbage the robot can pick- within 150-200 grams.
 
-• Speed of the robot-Less than 0.5m/s
+• Speed of the robot-Less than 0.1m/s
 
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
 
-Design an attractive and  automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.5m/s.
+Design an attractive and  automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.1m/s.
 
 ### **Functions**
 
@@ -106,7 +106,7 @@ Design an attractive and  automatic beach cleaning robot.It must cost less than 
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constriant of having the dimensions less than 15x10x10 inch and should be able to collect the garbage of size to and weight spanning between 150-200 grams,and it's speed must be less than 0.5m/s it must be able to alert people of its presence.
+Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constriant of having the dimensions less than 15x10x10 inch and should be able to collect the garbage of size to and weight spanning between 150-200 grams,and it's speed must be less than 0.1m/s it must be able to alert people of its presence.
 And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full it must change its path on encountering an obstacle, it must be motivating to the people when it collects the garbage and it must move in specific track and comeback after the work is over.
 
 
