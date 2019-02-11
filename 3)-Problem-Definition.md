@@ -90,8 +90,20 @@ Design an automatic movable beach cleaning robot which is shockproof and attract
 
 •   Alert the user when power is low
 
+•   Must be able to store the collected garbage into bin
 
-•   Must alert coast guard when power is low.
+•   Must be able to alert the operator once the bin is full
+
+•   Must be able to move in different direction when it comes across obstacles
+
+•  Must motivate the people when it collects the garbage
+
+•   Must move in specific track and comeback after the work is over
+
+
+
+
+
 
 
 
