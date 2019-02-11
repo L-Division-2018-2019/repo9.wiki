@@ -109,7 +109,7 @@ Design an automatic movable beach cleaning robot which is shockproof and attract
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-To design a wireless(automatic)beach cleaning robot that acts as a locomotive which is insulated to prevent passage of current while maintaining its attractive look and toughness with a budget of around only Rs. 5000, but also keeping its weight significantly low and making it fit into the dimensions of a mere 15-inch laptop while making it able to carry loads of about 200g. It should emit a particular sound for people to be aware of its approach and alert the coast guards on multiple occasions like when the bin is full or when the robot is running on low power.
+Design an automatic movable beach cleaning robot which is shockproof and attractive to look at.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x15x15 inch and should be able to pick the garbage of size to and weight less than 150-200 grams,and it's speed must be less than 5km/hr
 
 
 
