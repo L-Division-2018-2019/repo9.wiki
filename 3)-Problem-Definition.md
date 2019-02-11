@@ -107,7 +107,7 @@ Design an attractive and  automatic beach cleaning robot.It must cost less than 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
 Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constriant of having the dimensions less than 15x10x10 inch and should be able to collect the garbage of size to and weight spanning between 150-200 grams,and it's speed must be less than 0.1m/s it must be able to alert people of its presence.
-And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full it must change its path on encountering an obstacle, it must be motivating to the people when it collects the garbage and it must move in specific track and comeback after the work is over.
+And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full it must change its path on encountering an obstacle, it must be motivating to the people when it collects the garbage.
 
 
 
