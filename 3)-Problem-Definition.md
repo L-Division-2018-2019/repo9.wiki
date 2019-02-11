@@ -35,30 +35,30 @@ The Government of India, Coast Guards at Beaches
 |----------------------------|----------------------------------|
 |Based on the weight of garbage the robot can pick|Robot should be capable of carrying garbage around 150-200 grams.|
 |Based on the client's budget|The cost of the robot should be within Rs.5000.|
-|Based on garbage picked by the robot|The robot should collect garbage, store in the bin and alert once it is full.|
-|Based on the client's operating need|The robot should have compartments for all types of wastes.|
-|Based on the client's expectations|The robot should be low on weight.|
+|Based on garbage picked by the robot|The robot should collect garbage, and store in bin and alert once it is full.|
+|Based on the client's operating sped of the robot|The robot should move less than 5km/hr.|
+|Based on the client's expectations|The robot should be less than 5kg on weight.|
 
 
 # **Priority Comparison Chart (PCC)**
 
-|       |Attractiveness & toughness|Locomotive|Insulation|Wireless|Score|
-|-------|------------------|-------------|----------|-----------|-----|
-|Attractiveness & toughness|x|0|0|0|0|
-|Locomotive|1|x|1|0|2|
-|Insulation|1|0|x|0|1
-|Wireless|1|1|1|x|3|
+|       |Attractiveness|Movable|Shockproof|Automatic|Score|
+|-------|------------------|-------------|----------|--------|------|
+|Attractiveness|x|0|0|0|0|
+|Movable|1|x|1|0|2|
+|Shockproof|1|0|x|0|1
+|Automatic|1|1|1|x|3|
 
 
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
 
-Wireless
+Automatic
 
-Locomotive
+Movable
 
-Insulation
+Shockproof
 
-Attractiveness & toughness
+Attractiveness
 
 
 
