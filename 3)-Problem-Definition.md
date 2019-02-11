@@ -109,8 +109,8 @@ Design an automatic movable beach cleaning robot which is shockproof and attract
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an automatic movable beach cleaning robot which is shockproof and attractive to look at.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x15x15 inch and should be able to pick the garbage of size to and weight less than 150-200 grams,and it's speed must be less than 5km/hr
-
+Design an automatic movable beach cleaning robot which is shockproof and attractive to look at.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x15x15 inch and should be able to pick the garbage of size to and weight less than 150-200 grams,and it's speed must be less than 5km/hr it Must be able to alert people of its presence.
+And also Alert the user when power is low it Must be able to store the collected garbage into bin and alert the operator once the bin is full it Must move in different direction when it comes across obstacles it Must be motivatating to the people when it collects the garbage it Must move in specific track and comeback after the work is over
 
 
 
