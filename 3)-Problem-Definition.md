@@ -64,7 +64,7 @@ Attractiveness
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-To design a wireless(automatic) beach cleaning robot that acts as a locomotive which is insulated to prevent passage of current while maintaining its attractive look and toughness.
+To design an automatic movable beach cleaning robot which is shockproof and attractive to look at
 
 ### **Constraints**
 
