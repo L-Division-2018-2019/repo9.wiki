@@ -12,23 +12,23 @@ The Government of India, Coast Guards at Beaches
 |SI.NO.|  Question's Asked                                 | Client's Answers                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
 |  1  |  Should the robot be fully automatic or remote controlled? |     Fully automatic.                       | Objectives          
-|  2  |  Should it collect waste while moving or stop when there is waste to collect? |Must keep moving at all times.|                       
+|  2  |  Should it collect waste while moving or stop when there is waste to collect? |It must be movable.|                       
 |  3  |  How do you want the build of the robot to be? | It should be attractive. |
-|4| What safety measures do you want on board?| Make it insulated to avoid sparks. |                 
-|5|What do you want the robot to do when the power is low? |Alert coast guards through wireless means.|Functions
-|6|What do you want the robot to do with the collected wastes?|Store it in the on board bin.|
-|7|In particular, what do you want the robot to do after collecting the waste?|Must alert the coast guard once the bin is full.|
-|8|What must the robot do when it faces obstacle?|It must move around|
-|9|How should the robot move on the beach?| It must move on a specified track|
-|10|What should the robot do when the bin is full with trash?| It should come back to its original place|
-|11|What must the robot do when it collects the waste?| It must motivate people|
-|12|What should be the size of the robot?|Must not exceed a 15-inch laptop's dimensions. |Constraints
-|13|What about its speed ?|Keep the speed very low so that people don't run behind it.|
-|14|What should be the weight of the robot?|Keep it low so that it is portable.|
-|15|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
-|16|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
-|17|Do you want it to have compartments for various wastes ?| Yes,one for dry waste and another for wet waste.|
-|18|Do you want it to move be completely silent or have an alarm on board ?| Yes, people should know that it is approaching and be ready to dump their wastes.
+|4| What safety measures do you want on board?| It should be shockproof. |                 
+|5|What do you want the robot to do when the power is low? |Alert Operator.|Functions
+|6|Do you want it to move be completely silent or have an alarm on board ?| Alert the people|
+|7|What do you want the robot to do with the collected wastes?|Store it with it in different respective compartments.|
+|8|In particular, what do you want the robot to do after collecting the waste?|Must alert the operator once the capacity is full|
+|9|What must the robot do when it faces obstacle?|It must move in different direction|
+|10|How should the robot move on the beach?| It must move on a specified track|
+|11|What should the robot do when the bin is full with trash?| It should come back to its original place|
+|12|What must the robot do when it collects the waste?| It must motivate people|
+|13|What should be the size of the robot?|Must not exceed a 15-inch laptop's dimensions. |Constraints
+|14|What about its speed ?|speed must be less than 5km/hr|
+|15|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
+|16|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
+|17|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
+
 
 # **Requirement table from the survey**
 |Observation                 |Requirement                       |
