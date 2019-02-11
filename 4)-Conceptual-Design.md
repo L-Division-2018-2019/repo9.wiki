@@ -4,3 +4,5 @@ Design a locomotive beach cleaning robot which should be wireless, rugged in nat
 
 
 # **Morphological Chart**
+|Function|  Mean 1                               | Mean 2                                          |  Mean 3      | MEan 4|
+|------|-------------------------------------------|-------------------------------------------------|----------------|-----|
