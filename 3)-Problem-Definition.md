@@ -64,22 +64,22 @@ Attractiveness
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-To design an automatic movable beach cleaning robot which is shockproof and attractive to look at
+Design an automatic movable beach cleaning robot which is shockproof and attractive to look at
 
 ### **Constraints**
 
-•	Budget – Around Rs.5000.
+•	Budget – Less than Rs.5000.
 
-•	Weight of the robot- Low(considering components onboard-5kgs.).
+•	Weight of the robot- Less than 5Kg(considering components onboard-5kgs.).
 
-•	Dimensions – Similar to that of a 15-inch personal computer.
+•	Dimensions – Less than 15x15x15 inch
 
 •	The weight of garbage the robot can pick- within 150-200 grams.
 
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
 
-To design a wireless(automatic)beach cleaning robot that acts as a locomotive which is insulated to prevent passage of current while maintaining its attractive look and toughness with a budget of around only Rs. 5000, but also keeping its weight significantly low and making it fit into the dimensions of a mere 15-inch laptop while making it able to carry loads of about 200g.
+Design an automatic movable beach cleaning robot which is shockproof and attractive to look at.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x15x15 inch and should be able to pick the garbage of size to and weight less than 150-200 grams
 
 ### **Functions**
 
