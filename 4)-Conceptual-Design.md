@@ -4,5 +4,5 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 
 # **Morphological Chart**
-|Function|  Mean 1                               | Mean 2                                          |  Mean 3      | MEan 4|
+|Function|  Mean 1                               | Mean 2                                          |  Mean 3      | Mean 4|
 |------|-------------------------------------------|-------------------------------------------------|----------------|-----|
