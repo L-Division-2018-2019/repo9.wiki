@@ -59,8 +59,12 @@ USE CASE 3  TRASH COLLECT MECHANISM
 
 
 
+##  **MORPHOLOGICAL CHART**
 
+|Function	  |Mean 1   |	  Mean 2        |	Mean 3       |	Mean 4          |
+|---------------|-------|----------------|-------------------|---------------|
+|Communication	  |Bluetooth|	Wi-Fi	       |      Wired          |Switch           |         
+|Sensing	  |IR	    |  Ultrasonic      |    Light switch     |	               |      
+|Base movement	  |Wheels   |rack and pinion mechanism |   Tracked wheels    |     Robotic legs            | 
+|Pick and place	  |Gripper  |Magnetic picking  |     Open Basket       |   Forklift      |
 
-# **Morphological Chart**
-|Function|  Mean 1                               | Mean 2                                          |  Mean 3      | Mean 4|
-|------|-------------------------------------------|-------------------------------------------------|----------------|-----|
