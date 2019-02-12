@@ -13,6 +13,13 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |2    |                         |RECEIVES THE COMMAND  |
 |3    |	                        |SWITCHES THE ROBOT ON |
 
+# **TABLE 2**
+USE CASE 2:-MOVEMENT OF THE ROBOT ON THE BEACH
+|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+|-----|-------------------|-------------|
+|4|        |SENSES THE ACTUATION|
+|5|  |MOVES ON THE BEACH|
+
 
 
 
