@@ -20,6 +20,37 @@ USE CASE 2:-MOVEMENT OF THE ROBOT ON THE BEACH
 |-----|-----------------|-------------|
 |4|        |SENSES THE ACTUATION|
 |5|        |MOVES ON THE BEACH|
+|6|        |PLAY MUSIC TO DRAW ATTENTION OF PEOPLE|
+
+# **TABLE 3**
+
+USE CASE 3  TRASH COLLECT MECHANISM
+
+|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+|-----|-----------------|-------------|
+|7|         |SENSES THE GARBAGE PUT IN THE BIN|
+|8|         |PROVIDES CHOCOLATE|
+
+# **TABLE 4**
+
+## **USE CASE 4 OBSTACLE SENSING MECHANISM**
+
+|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+|-----|-----------------|-------------|
+|9|          |SENSES THE OBSTACLE|
+|10|     |CHANGES ITS PATH|
+
+# **TABLE 5**
+
+## **USE CASE 5 SENSING AND ALERTING**
+
+|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+|-----|-----------------|-------------|
+|11|          |WHEN BATTERY LOW, ALERTS THE USER|
+|12|          |WHEN BIN IS FULL, MOVES BACK TO THE ORIGINAL PLACE AND DUMP IT|
+
+
+
 
 
 
