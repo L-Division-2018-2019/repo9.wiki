@@ -1,6 +1,6 @@
 # **Problem Definition**
 
-Design a locomotive beach cleaning robot which should be wireless, rugged in nature, aesthetically pleasing and user friendly. The robot shouldn’t exceed the cost of 4000 rupees and must weigh utmost 1.5kg. It must be capable of lifting garbage of different sizes weighing in the range of 10g to 20g. The height, length and width of robot shouldn’t exceed 15cmx10cmx10cm respectively and can be operated within 8 meter from the controller. The robot should be able to move both on land and water, by collecting the garbage and dumping in the bin until its full
+Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams,and it's speed must be less than 0.1 m/s at a time it must be able to draw attention of people of its presence. And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
 
 
 # **Morphological Chart**
