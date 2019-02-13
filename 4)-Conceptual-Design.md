@@ -30,8 +30,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS|SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|7|          |SENSES OBSTACLE|
-|8|         |CHANGES TO ALTERNATE PATH|
+|7|OBSTACLE ON PATH          | CHANGES TO ALTERNATE PATH|
 
 # **TABLE 4**
 
@@ -39,8 +38,8 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|9|          |WHEN BATTERY LOW, ALERTS THE OPERATOR|
-|10|          |WHEN BIN IS FULL, MOVES TO DUMPING AREA ON PROJECTED PATH|
+|8|BATTERY LOW          |ALERTS THE OPERATOR|
+|9|BIN FULL             |MOVES TO DUMPING AREA ON PROJECTED PATH|
 
 # **TABLE 5**
 
@@ -48,7 +47,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|11| SWITCH OFF| COMPLETE SHUTDOWN |
+|10| SWITCH OFF| COMPLETE SHUTDOWN |
 
 
 # **BLACK BOX**
