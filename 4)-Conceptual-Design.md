@@ -71,5 +71,5 @@ USE CASE 3  TRASH COLLECT MECHANISM
 |Communication	  |Bluetooth|	Wi-Fi	       |      Wired          |Switch           |         
 |Sensing	  |IR	    |  Ultrasonic      |    Light      |	Proximity sensor               |      
 |Base movement	  |Wheels   |Rack and Pinion mechanism |   Tracked wheels    |     Robotic legs            | 
-|Collecting waste	  |Gripper  |Magnetic picking  |     Open Basket       |   Forklift      |
+|Collecting waste	  |Gripper  |Conveyor dragging  |     Open Basket       |   Forklift      |
 
