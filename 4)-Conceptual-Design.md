@@ -62,7 +62,8 @@ USE CASE 3  TRASH COLLECT MECHANISM
 ![BLACK BOX](https://drive.google.com/file/d/1i4FWrZZ6KEiuBz-BGqJdJyK5IrRRKqd_/view?usp=drivesdk)
 
 # **GLASS BOX**
-![GLASS BOX](https://drive.google.com/file/d/1-D5ulDVsHo8l34IHOuKPSY6mlfcbMYxE/view?usp=drivesdk)
+![new microsoft word document_1](https://user-images.githubusercontent.com/46890620/52710964-a4fb5980-2fb6-11e9-95f9-159d582864eb.PNG)
+
 
 ##  **MORPHOLOGICAL CHART**
 
