@@ -11,47 +11,40 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |:---:|:-----------------------:|:--------------------:|
 |1    |	SWITCH ON	        |                      |
 |2    |                         |RECEIVES THE COMMAND  |
-|3    |	                        |SWITCHES THE ROBOT ON |
+|3    |	                        |ALL SYSTEMS GET TURNED ON |
 
 # **TABLE 2**
 ## **USE CASE 2:-MOVEMENT OF THE ROBOT ON THE BEACH**
 
 |STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|4|        |SENSES THE ACTUATION|
-|5|        |MOVES ON THE BEACH|
-|6|        |PLAY MUSIC TO DRAW ATTENTION OF PEOPLE|
+|4| SWITCH ON       |                               |
+|5|                 |MOVES ON THE PREPROGRAMMED PATH|
+|6|                 |EMITS BEEPING SOUND TO LET PEOPLE KNOW ITS PRESENSE|
 
-# **TABLE 3**
 
-USE CASE 3  TRASH COLLECT MECHANISM
 
-|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+# **TABLE 3 **
+
+## **USE CASE 3 OBSTACLE SENSING MECHANISM**
+
+|STEPS|SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|7|         |SENSES THE GARBAGE PUT IN THE BIN|
-|8|         |PROVIDES CHOCOLATE|
+|9|          |SENSES OBSTACLE|
+|10|         |CHANGES TO ALTERNATE PATH|
 
 # **TABLE 4**
 
-## **USE CASE 4 OBSTACLE SENSING MECHANISM**
+## **USE CASE 4 SENSING AND ALERTING**
 
-|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+|STEPS| SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|9|          |SENSES THE OBSTACLE|
-|10|     |CHANGES ITS PATH|
+|11|          |WHEN BATTERY LOW, ALERTS THE OPERATOR|
+|12|          |WHEN BIN IS FULL, MOVES TO DUMPING AREA ON PROJECTED PATH|
 
 # **TABLE 5**
 
-## **USE CASE 5 SENSING AND ALERTING**
-
-|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
-|-----|-----------------|-------------|
-|11|          |WHEN BATTERY LOW, ALERTS THE USER|
-|12|          |WHEN BIN IS FULL, MOVES BACK TO THE ORIGINAL PLACE AND DUMP IT|
-
-# **TABLE 6**
-
-## **USE CASE 6  ENDING THE PROCESS**
+## **USE CASE 5  ENDING THE PROCESS**
 
 |STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
 |-----|-----------------|-------------|
@@ -72,6 +65,6 @@ USE CASE 3  TRASH COLLECT MECHANISM
 |---------------|-------|----------------|-------------------|---------------|
 |Communication	  |Bluetooth|	Wi-Fi	       |      Wired          |Switch           |         
 |Sensing	  |IR	    |  Ultrasonic      |    Light      |	Proximity sensor               |      
-|Base movement	  |Wheels   |Rack and Pinion mechanism |   Tracked wheels    |     Robotic legs            | 
-|Collecting waste	  |Gripper  |Conveyor dragging  |     Open Basket       |   Forklift      |
+|Base movement	  |Wheels   |Rack and Pinion mechanism |   Trak wheel System    |     Robotic legs            | 
+|Collecting waste	  |Gripper or pick and place system  |Conveyor belt   |     Open Basket       |   Forklift      |
 
