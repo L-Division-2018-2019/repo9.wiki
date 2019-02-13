@@ -57,7 +57,8 @@ USE CASE 3  TRASH COLLECT MECHANISM
 |-----|-----------------|-------------|
 |13| SWITCH OFF| SHUTS DOWN THE ROBOT|
 
-
+# **GLASS BOX**
+![GLASS BOX](https://drive.google.com/file/d/1-D5ulDVsHo8l34IHOuKPSY6mlfcbMYxE/view?usp=drivesdk)
 
 ##  **MORPHOLOGICAL CHART**
 
