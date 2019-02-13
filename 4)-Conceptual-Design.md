@@ -24,7 +24,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 
 
-# **TABLE 3 **
+# TABLE 3 
 
 ## **USE CASE 3 OBSTACLE SENSING MECHANISM**
 
