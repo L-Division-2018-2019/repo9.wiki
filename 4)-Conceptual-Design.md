@@ -59,7 +59,8 @@ USE CASE 3  TRASH COLLECT MECHANISM
 
 
 # **BLACK BOX**
-![BLACK BOX](https://drive.google.com/file/d/1i4FWrZZ6KEiuBz-BGqJdJyK5IrRRKqd_/view?usp=drivesdk)
+![49486794-dd1f4700-f865-11e8-9222-49808a6b4f91](https://user-images.githubusercontent.com/46890620/52711054-e0962380-2fb6-11e9-9086-6308c167f15a.png)
+
 
 # **GLASS BOX**
 ![new microsoft word document_1](https://user-images.githubusercontent.com/46890620/52710964-a4fb5980-2fb6-11e9-95f9-159d582864eb.PNG)
