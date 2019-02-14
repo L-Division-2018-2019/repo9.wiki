@@ -22,7 +22,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |5|                 |SYSTEM GET STARTED|
 |6| GIVE COMMAND USING REMOTE |
 |7|               |BOT START MOVING|
-|8|                |EMITS BEEPING SOUND TO LET PEOPLE KNOW ITS PRESENSE|
+|8|                |EMITS BEEPING SOUND TO LET PEOPLE KNOW ITS PRESENCE|
 
 
 # TABLE 3 
