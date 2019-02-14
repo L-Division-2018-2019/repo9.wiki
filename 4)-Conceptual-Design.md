@@ -12,7 +12,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 4) Display Good Day Message.
 
-5)Sense Obstacle, change path.
+5) Sense Obstacle, change path.
 
 
 
