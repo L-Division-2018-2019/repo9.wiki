@@ -19,9 +19,10 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
 |4| SWITCH ON       |                               |
-|5|                 |MOVES ON THE PREPROGRAMMED PATH|
-|6|                 |EMITS BEEPING SOUND TO LET PEOPLE KNOW ITS PRESENSE|
-
+|5|                 |SYSTEM GET STARTED|
+|6| GIVE COMMAND USING REMOTE |
+|7|               |BOT START MOVING|
+|8|                |EMITS BEEPING SOUND TO LET PEOPLE KNOW ITS PRESENSE|
 
 
 # TABLE 3 
