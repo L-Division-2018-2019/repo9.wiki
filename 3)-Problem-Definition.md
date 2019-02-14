@@ -11,7 +11,7 @@ The Government of India, Coast Guards at Beaches
 
 |SI.NO.|  Question's Asked                                 | Client's Answers                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
-|  1  |  Should the robot be fully automatic or remote controlled? |     Fully automatic.                       | Objectives          
+|  1  |  Should the robot be fully automatic or semi automatic? |     semi automatic                       | Objectives          
 |  2  |  Should it collect waste while moving or stop when there is waste to collect? |It must be movable.|                       
 |  3  |  How do you want the build of the robot to be? | It should be attractive. |
 |4| What safety measures do you want on board?| It should be shockproof. |                 
@@ -61,7 +61,7 @@ Attractiveness
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-Design an automatic and attractive beach cleaning robot.
+Design an semi automatic and attractive beach cleaning robot.
 
 ### **Constraints**
 
@@ -78,7 +78,7 @@ Design an automatic and attractive beach cleaning robot.
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
 
-Design an attractive and  automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.1m/s.
+Design an attractive and semi automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.1m/s.
 
 ### **Functions**
 
@@ -106,7 +106,7 @@ Design an attractive and  automatic beach cleaning robot.It must cost less than 
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams,and it's speed must be less than 0.1 m/s at a time it must be able to draw attention of people of its presence. And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
+Design an attractive and semi automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams,and it's speed must be less than 0.1 m/s at a time it must be able to draw attention of people of its presence. And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
 
 
 
