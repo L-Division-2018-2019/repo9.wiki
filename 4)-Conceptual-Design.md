@@ -66,5 +66,5 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |Communication	  |Bluetooth|	Wi-Fi	       |      Wired          |Switch           |         
 |Sensing	  |IR	    |  Ultrasonic      |    Light      |	Proximity sensor               |      
 |Base movement	  |Wheels   |Rack and Pinion mechanism |   Track wheel System    |     Robotic legs            | 
-|Collecting waste	  |Gripper or pick and place system  |Conveyor belt   |     Open Basket       |   Forklift      |
+|Collecting waste	  |Gripper or pick and place system  |Conveyor belt   |     Shovel Bucket      |   Forklift      |
 
