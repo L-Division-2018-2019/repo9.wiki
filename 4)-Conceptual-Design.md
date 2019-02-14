@@ -7,7 +7,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 ## **TABLE 1**
 ## **USE CASE 1 :- ACTIVATION**
 
-|STEPS|	USER INTERACTIONS	|  ROBOT ACTIONS       |
+|STEPS|	USER ACTION	|  ROBOT ACTIONS       |
 |:---:|:-----------------------:|:--------------------:|
 |1    |	SWITCH ON	        |                      |
 |2    |                         |RECEIVES THE COMMAND  |
@@ -16,7 +16,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 # **TABLE 2**
 ## **USE CASE 2:-MOVEMENT OF THE ROBOT ON THE BEACH**
 
-|STEPS| USER INSTRUCTIONS| ROBOT ACTIONS|
+|STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
 |4| SWITCH ON       |                               |
 |5|                 |MOVES ON THE PREPROGRAMMED PATH|
