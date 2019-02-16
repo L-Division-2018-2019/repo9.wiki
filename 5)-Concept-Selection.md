@@ -31,21 +31,21 @@ The best concept selected is
 
 |Design Idea No.|Objective|Score given| Justification|
 |---------------|---------|-----------|-------------|
-|1              |Automatic |       |           |
-|                |Locomotive |        |         |
-|               |Attractive|        |          |
-|2              |Automatic |       |           |
-|                |Locomotive |        |         |
-|               |Attractive|        |          |
-|3              |Automatic |       |           |
-|                |Locomotive |        |         |
-|               |Attractive|        |          |
-|4              |Automatic |       |           |
-|                |Locomotive |        |         |
-|               |Attractive|        |          |
-|5              |Automatic |       |           |
-|                |Locomotive |        |         |
-|               |Attractive|        |          |
+|1              |Automatic |          |             |
+|                |Locomotive|        |              |
+|               |Attractive|         |              |
+|2              |Automatic |         |              |
+|                |Locomotive|        |              |
+|               |Attractive|         |              |
+|3              |Automatic |         |              |
+|                |Locomotive|        |              |
+|               |Attractive|         |              |
+|4              |Automatic |         |              |
+|                |Locomotive|        |              |
+|               |Attractive|         |              |
+|5              |Automatic |         |              |
+|                |Locomotive|        |              |
+|               |Attractive|         |              |
 
 
 
