@@ -37,17 +37,16 @@ The Government of India, Coast Guards at Beaches
 |Based on the client's budget|The cost of the robot should be within Rs.5000.|
 |Based on garbage picked by the robot|The robot should collect garbage, and store in bin and alert once it is full.|
 |Based on the client's operating sped of the robot|The robot should move less than 0.1m/s.|
-|Based on the client's expectations|The robot should be less than 5kg on weight.|
+|Based on the client's expectations|The robot should be less than 5kg in weight.|
 
 
 # **Priority Comparison Chart (PCC)**
 
-|       |Attractiveness|locomotive|Automatic|Score|
+|       |Attractiveness|Locomotive|Automatic|Score|
 |-------|------------------|-------------|----------|--------|
 |Attractiveness|x|0|0|0|
-|locomotive|0|x|1|1|
+|Locomotive|0|x|1|1|
 |Automatic|1|1|x|2|
-
 
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
 
@@ -61,13 +60,13 @@ Attractiveness
 
 ## **Problem Definition VERSION 1 (Including Objectives)**
 
-Design an semi automatic and attractive beach cleaning robot.
+Design a semi-automatic and attractive beach cleaning robot.
 
 ### **Constraints**
 
 •	Budget – Less than Rs.5000.
 
-•	Weight of the robot- Less than 5Kg(considering components on board-5kgs.).
+•	The weight of the robot- Less than 5Kg(considering components on board-5kgs.).
 
 •	Dimensions – Less than 15x10x10 inch
 
@@ -78,16 +77,16 @@ Design an semi automatic and attractive beach cleaning robot.
 
 ## **Problem Definition VERSION 2(Including Objectives and Constraints)**
 
-Design an attractive and semi automatic beach cleaning robot.It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams,and it's speed must be less than 0.1m/s.
+Design an attractive and semi-automatic beach cleaning robot. It must cost less than RS.5000 and weigh less than 5 kg having the dimensions less than 15x10x10 inch and should be able to pick the garbage of size to and weight span of 150-200 grams, and its speed must be less than 0.1m/s.
 
 ### **Functions**
 
 
-•   Must be able to draw attention of people of its presence.
+•   Must be able to draw the attention of people to make them aware of its presence.
 
 •   Alert the user when power is low
 
-•   Must be able to store the collected garbage into bin
+•   Must be able to store the collected garbage into the bin
 
 •   Must be able to alert the operator once the bin is full
 
@@ -95,7 +94,7 @@ Design an attractive and semi automatic beach cleaning robot.It must cost less t
 
 •   Must motivate the people when it collects the garbage
 
-•   Must move in specific track and comeback after the work is over
+•   Must move in specific track and come back after the work is over
 
 
 
@@ -106,7 +105,7 @@ Design an attractive and semi automatic beach cleaning robot.It must cost less t
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an attractive and semi automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams,and it's speed must be less than 0.1 m/s at a time it must be able to draw attention of people of its presence. And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
+Design an attractive and semi-automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams, and its speed must be less than 0.1 m/s at a time it must be able to draw the attention of people of its presence. And also Alert the user when power is low, it must be able to store the collected garbage into the bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
 
 
 
