@@ -13,7 +13,7 @@ Attractiveness
 |Automatic|          |
 |Locomotive|         |
 |Attractive|         |
-
+|cost|      |
 
 # **Pugh Chart**
 |Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
@@ -21,6 +21,7 @@ Attractiveness
 |Automatic|        |             |             |             |             |             |
 |Locomotive|       |             |             |             |             |             |
 |Attractive|        |             |             |             |             |             |
+|cost|            |           |         |           |           |          |
 |+Score|        |             |             |             |             |             |
 |-Score|        |             |             |             |             |             |
 |Total|        |             |             |             |             |             |
