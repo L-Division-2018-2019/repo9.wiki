@@ -1,6 +1,7 @@
 # **Clustering of subsystem**
 
-![capture](https://user-images.githubusercontent.com/46890620/52912970-f53c2980-32de-11e9-9e14-9eb75f7230f0.PNG)
+![capture](https://user-images.githubusercontent.com/46890620/52913092-70520f80-32e0-11e9-8b79-76cfd6bb615d.PNG)
+
 
 
 
