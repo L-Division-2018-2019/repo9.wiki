@@ -1,6 +1,7 @@
 # **Clustering of subsystem**
 
-![capture](https://user-images.githubusercontent.com/46890620/52912842-4519f100-32dd-11e9-9b51-faebb2657634.PNG)
+![capture](https://user-images.githubusercontent.com/46890620/52912970-f53c2980-32de-11e9-9e14-9eb75f7230f0.PNG)
+
 
 
 # **Subsystem**
@@ -28,10 +29,9 @@
 JUSTIFICATION:- 
 
 
-1) Control unit sends input data in the form of Bluetooth signal for actuation in response with locomotory unit.(DATA)
+1) Control unit sends input data in the remote control for actuation in response with locomotion unit.(DATA)
 
 
-2) Display unit displays the total count of boxes in response to control unit.(DATA)
 
 
 ### LOCOMOTIVE UNIT :
