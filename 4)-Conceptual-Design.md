@@ -1,18 +1,20 @@
 # **Problem Definition**
 
-Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams,and it's speed must be less than 0.1 m/s at a time it must be able to draw attention of people of its presence. And also Alert the user when power is low ,it must be able to store the collected garbage into bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
+Design an attractive and automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams,and its speed must be less than 0.1 m/s at a time it must be able to draw the attention of people of its presence. And also Alert the user when power is low, it must be able to store the collected garbage into the bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
 
 # **FUNCTIONS TO BE PERFORMED BY THE ROBOT**
 
-1) Realize SWITCH ON and OFF position.
+1) SWITCH ON and OFF position.
 
-2) Move on already fixed path.
+2) Move on an already fixed (preprogrammed) path.
 
-3) Alert when low battery or full bin.
+3) Alert at times like low battery.
 
-4) Display Good Day Message.
+4) Move to dump sight when the bin gets full.
 
-5) Sense Obstacle, change path.
+5) Display "Have a Good Day" Message.
+
+6) Sense obstacle, change the path.
 
 
 
@@ -27,7 +29,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |STEPS|	USER ACTION	|  ROBOT ACTIONS       |
 |:---:|:-----------------------:|:--------------------:|
 |1    |	SWITCH ON	        |                      |
-|2    |                         |RECEIVES THE COMMAND  |
+|2    |                         |RECEIVES COMMAND  |
 |3    |	                        |ALL SYSTEMS GET TURNED ON |
 
 # **TABLE 2**
@@ -36,10 +38,10 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
 |4| SWITCH ON       |                               |
-|5|                 |SYSTEM GET STARTED|
-|6| GIVE COMMAND USING REMOTE |
-|7|               |BOT START MOVING|
-|8|                |EMITS BEEPING SOUND TO LET PEOPLE KNOW ITS PRESENCE|
+|5|                 |SYSTEMS GET STARTED|
+|6| Remote-controlled commands |
+|7|               |BOT STARTS MOVING|
+|8|                |EMITS BEEPING SOUND TO LET PEOPLE KNOW OF ITS PRESENCE|
 
 
 # TABLE 3 
@@ -84,8 +86,8 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |Function	  |Mean 1   |	  Mean 2        |	Mean 3       |	Mean 4          | Mean 5 |
 |---------------|-------|----------------|-------------------|---------------|----------|
-|Communication	  |Bluetooth|	Wi-Fi	       |      Wired          |Switch           |         
-|Sensing	  |IR	    |  Ultrasonic      |    Light      |	Proximity sensor               |      
-|Base movement	  |Wheels   |Rack and Pinion mechanism |   Track wheel System    |     Robotic legs            | 
-|Collecting waste	  |Gripper or pick and place system  |Conveyor belt   |     Shovel Bucket      |   Forklift      |    Open Bin|
+|Communication	  | Wired | Wireless |         
+|Sensors	  |IR	    |  Ultrasonic      |    Light      |	Proximity sensor               |      
+|Base movement	  |Wheels   | Track wheel System | Robotic legs | 
+|Waste-collecting system|Gripper/PAP system  |Conveyor belt   |     Shovel Bucket      |   Forklift      |    Open Bin|
 
