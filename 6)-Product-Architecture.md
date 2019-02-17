@@ -5,5 +5,11 @@
 
 # **Subsystem**
 
+1.Control unit.
+
+2.Pick and place unit.
+
+3.Locomotive and conveyor unit.
+
 
 # **Component Hierarchy**
