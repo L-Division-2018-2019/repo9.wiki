@@ -11,7 +11,7 @@ The Government of India, Coast Guards at Beaches
 
 |SI.NO.|  Question's Asked                                 | Client's Answers                                           |  Category      |
 |------|-------------------------------------------|-------------------------------------------------|----------------|
-|  1  |  Should the robot be fully automatic or semi automatic? |     semi automatic                       | Objectives          
+|  1  |  Should the robot be fully automatic or semi automatic? |     Semi-automatic                       | Objectives          
 |  2  |  Should it collect waste while moving or stop when there is waste to collect? |It must be movable.|                       
 |  3  |  How do you want the build of the robot to be? | It should be attractive. |
 |4| What safety measures do you want on board?| It should be shockproof. |                 
