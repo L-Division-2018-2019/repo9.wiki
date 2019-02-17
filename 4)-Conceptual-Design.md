@@ -93,3 +93,14 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |Base movement	  |Wheels   | Track wheel System | Robotic legs | 
 |Waste-collecting system|Gripper/PAP system  |Conveyor belt   |     Shovel Bucket      |   Forklift      |    Open Bin|
 
+
+# **VARIOUS CONCEPTS**
+
+
+
+
+
+
+
+
+
