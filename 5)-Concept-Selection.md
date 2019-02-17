@@ -6,6 +6,8 @@ Locomotive
 
 Attractiveness
 
+Cost
+
 # **Assigned weightages for stated objectives:**
 
 |Objectives|Weightage|
@@ -32,22 +34,26 @@ The best concept selected is
 
 |Design Idea No.|Objective|Score given| Justification|
 |---------------|---------|-----------|-------------|
-|1              |Automatic |          |             |
-|                |Locomotive|        |              |
+|1              |Automatic |         |              |
+|               |Locomotive|         |              |
+|               |Cost      |         |              |
 |               |Attractive|         |              |
 |2              |Automatic |         |              |
-|                |Locomotive|        |              |
+|               |Locomotive|         |              |
 |               |Attractive|         |              |
+|               |cost      |         |              |
 |3              |Automatic |         |              |
-|                |Locomotive|        |              |
+|               |Locomotive|         |              |
 |               |Attractive|         |              |
+|               |cost      |         |              |
 |4              |Automatic |         |              |
-|                |Locomotive|        |              |
+|               |Locomotive|         |              |
 |               |Attractive|         |              |
+|               |cost      |         |              |
 |5              |Automatic |         |              |
-|                |Locomotive|        |              |
+|               |Locomotive|         |              |
 |               |Attractive|         |              |
-
+|               |cost      |         |              |
 
 
 
