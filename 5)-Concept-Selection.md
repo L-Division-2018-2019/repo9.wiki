@@ -1,32 +1,34 @@
 # **LIST OF OBJECTIVES BASED ON PRIORITY**
 
-Automatic
+Attractive
 
-Locomotive
+Efficiency
 
-Attractiveness
+Storage Capacity
 
 Cost
 
-# **Assigned weightages for stated objectives:**
+Ease of use
+
+# **Assigned weight for stated objectives:**
 
 |Objectives|Weightage|
 |----------|---------|
-|Automatic|          |
-|Locomotive|         |
-|Attractive|         |
-|cost|      |
+|Attractive|      7    |
+|Efficiency|     8    |
+|Storage Capacity| 9   |
+|cost|   8   |
 
 # **Pugh Chart**
 |Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
-|---------|---------|-------------|-------------|-------------|-------------|-------------|
-|Automatic|        |             |             |             |             |             |
-|Locomotive|       |             |             |             |             |             |
-|Attractive|        |             |             |             |             |             |
-|cost|            |           |         |           |           |          |
-|+Score|        |             |             |             |             |             |
-|-Score|        |             |             |             |             |             |
-|Total|        |             |             |             |             |             |
+|----------|---------|-------------|-------------|-------------|-------------|-------------|
+|Attractive|  7      |             |             |  DATUM      |             |             |
+|Efficiency|   8     |             |             |  DATUM      |             |             |
+|Storage capacity|9  |             |             |  DATUM      |             |             |
+|cost|             8 |             |             |  DATUM      |             |             |
+|+Score|             |             |             |  DATUM      |             |             |
+|-Score|             |             |             |  DATUM      |             |             |
+|Total|              |             |             |  DATUM      |             |             |
 
 The best concept selected is 
 
