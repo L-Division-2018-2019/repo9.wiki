@@ -48,13 +48,13 @@ JUSTIFICATION:-
 1) Locomotory unit responses the input data provided by control unit for actuation.(DATA)
 
 
-2) Locomotory unit sends data in response to pick and place the object.(DATA)
+2) Locomotory unit sends data in response to collect trash(Pick and place).(DATA)
 
 
 3) Energy is transferred from locomotive to pick and place unit in order to achieve arm movement.(ENERGY)
 
 
-4) Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
+4) Beach cleaning robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
 
 
 
@@ -71,9 +71,9 @@ JUSTIFICATION:-
 JUSTIFICATION:-
 
 
-1) Pick and place unit receives data  to pick and place the boxes in response to locomotory unit.(DATA)
+1) Pick and place unit receives data  to collect trash in response to locomotion unit.(DATA)
 
 2) Energy is transferred from locomotive to pick and place unit in order to achieve arm movement.(ENERGY)
 
-3) Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
+3) Beach Cleaning robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
   
