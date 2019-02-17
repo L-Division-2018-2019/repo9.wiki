@@ -97,13 +97,13 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 # **VARIOUS CONCEPTS**
 
 
-1] ![new doc 2019-02-17 08 42 54_1](https://user-images.githubusercontent.com/46898624/52912460-e2722680-32d7-11e9-9fdf-b67d929e1650.jpg)
+1] ![new doc 2019-02-17 08 42 54_1](https://user-images.githubusercontent.com/46898624/52912460-e2722680-32d7-11e9-9fdf-b67d929e1650.j pg)
 
-2] ![new doc 2019-02-17 08 45 48_1](https://user-images.githubusercontent.com/46898624/52912463-e9993480-32d7-11e9-9f99-bf4ca1effe7e.jpg)
+2] ![new doc 2019-02-17 08 45 48_1](https://user-images.githubusercontent.com/46898624/52912463-e9993480-32d7-11e9-9f99-bf4ca1effe7e.j pg)
 
-3] ![new doc 2019-02-17 08 47 06_1](https://user-images.githubusercontent.com/46898624/52912467-f453c980-32d7-11e9-8b0d-2942275f23b7.jpg)
+3] ![new doc 2019-02-17 08 47 06_1](https://user-images.githubusercontent.com/46898624/52912467-f453c980-32d7-11e9-8b0d-2942275f23b7.j pg)
 
-4] ![new doc 2019-02-17 08 47 35_1](https://user-images.githubusercontent.com/46898624/52912472-fcac0480-32d7-11e9-873a-dfba6feba3ce.jpg)
+4] ![new doc 2019-02-17 08 47 35_1](https://user-images.githubusercontent.com/46898624/52912472-fcac0480-32d7-11e9-873a-dfba6feba3ce.j pg)
 
 
 
