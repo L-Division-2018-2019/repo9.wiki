@@ -31,7 +31,11 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |8| PRESS L|BOT MOVES LEFT|
 |9|                |SIMULTANEOUSLY EMITS PERIODIC SOUND TO LET PEOPLE KNOW OF ITS PRESENCE|
 
-
+|10|PRESS P | MOVES THE ARM TOWARDS THE TRASH|
+|11|PRESS Q|LIFTS THE GARBAGE|
+|12|PRESS S|TURNS TOWARDS THE BIN|
+|13|PRESS T|DROPS THE GARBAGE INTO THE BIN|
+|14|PRESS W|DROPS ALL THE COLLECTED WASTE FROM THE BIN|
 
 
 # **TABLE 3**
@@ -40,7 +44,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|10|BATTERY LOW          |ALERTS THE OPERATOR|
+|15|BATTERY LOW          |ALERTS THE OPERATOR|
 
 
 # **TABLE 4**
@@ -49,7 +53,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|11| SWITCH OFF| COMPLETE SHUTDOWN |
+|16| SWITCH OFF| COMPLETE SHUTDOWN |
 
 
 # **BLACK BOX**
