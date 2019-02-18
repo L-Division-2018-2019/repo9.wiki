@@ -97,7 +97,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 # **VARIOUS CONCEPTS**
 
 
-1] ![new doc 2019-02-17 08 42 54_1](https://user-images.githubusercontent.com/46898624/52912460-e2722680-32d7-11e9-9fdf-b67d929e1650.j pg)
+1] ![new doc 2019-02-17 08 42 54_1](https://user-images.githubusercontent.com/46898624/52912460-e2722680-32d7-11e9-9fdf-b67d929e1650.jpg)
 
 2] ![new doc 2019-02-17 08 45 48_1](https://user-images.githubusercontent.com/46898624/52912463-e9993480-32d7-11e9-9f99-bf4ca1effe7e.jpg)
 
