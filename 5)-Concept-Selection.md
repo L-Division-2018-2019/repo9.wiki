@@ -20,15 +20,15 @@ Ease of use
 |cost|   8   |
 
 # **Pugh Chart**
-|Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Design Idea 5|
-|----------|---------|-------------|-------------|-------------|-------------|-------------|
-|Attractive|  7      |             |             |  DATUM      |             |             |
-|Efficiency|   8     |             |             |  DATUM      |             |             |
-|Storage capacity|9  |             |             |  DATUM      |             |             |
-|cost|             8 |             |             |  DATUM      |             |             |
-|+Score|             |             |             |  DATUM      |             |             |
-|-Score|             |             |             |  DATUM      |             |             |
-|Total|              |             |             |  DATUM      |             |             |
+|Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Attractive|  7      |     0        |     +        |  DATUM      |      ++       |             
+|Efficiency|   8     |    +         |  +          |  DATUM      |       +      |             
+|Storage capacity|9  |        +     |     +        |  DATUM      |       0      |       
+|cost|             8 |     -        |        +     |  DATUM      |       -      |      
+|+Score|             |     17       |        32     |  DATUM      |       22      |   
+|-Score|             |        8     |         0    |  DATUM      |        8     |             
+|Total|              |         8    |          32   |  DATUM      |        14     |   
 
 The best concept selected is 
 
