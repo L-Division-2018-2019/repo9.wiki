@@ -70,12 +70,12 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 ##  **MORPHOLOGICAL CHART**
 
-|Function	  |Mean 1   |	  Mean 2        |	Mean 3       |	Mean 4          | Mean 5 |
-|---------------|-------|----------------|-------------------|---------------|----------|
+|Function	  |Mean 1   |	  Mean 2        |	Mean 3       |	Mean 4 |
+|---------------|-------|----------------|-------------------|---------------|
 |Communication	  | Wired | Wireless |         
 |Sensors	  |IR	    |  Ultrasonic      |    Light      |	Proximity sensor               |      
 |Base movement	  |Wheels   | Track wheel System | Robotic legs | 
-|Waste-collecting system|Gripper/PAP system  |Conveyor belt   |     Shovel Bucket      |   Forklift      |    Open Bin|
+|Waste-collecting system|Gripper/PAP system  |Conveyor belt   |     Shovel Bucket      |   Forklift      | 
 
 
 # **VARIOUS CONCEPTS**
