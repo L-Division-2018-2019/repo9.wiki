@@ -24,14 +24,12 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|4| SWITCH ON       |                               |
-|5|                 |SYSTEMS GET STARTED|
-|6| REMOTE CONTROLLED COMMANDS |
-|7| PRESS F               |BOT STARTS MOVING Forward
-|8| PRESS B|BOT MOVES BACKWARD|
-|9| PRESS R |BOT MOVES RIGHT|
-|10| PRESS L|BOT MOVES LEFT|
-|11|                |SIMULTANEOUSLY EMITS PERIODIC SOUND TO LET PEOPLE KNOW OF ITS PRESENCE|
+|4| REMOTE CONTROLLED COMMANDS |
+|5| PRESS F               |BOT STARTS MOVING Forward
+|6| PRESS B|BOT MOVES BACKWARD|
+|7| PRESS R |BOT MOVES RIGHT|
+|8| PRESS L|BOT MOVES LEFT|
+|9|                |SIMULTANEOUSLY EMITS PERIODIC SOUND TO LET PEOPLE KNOW OF ITS PRESENCE|
 
 
 
@@ -42,7 +40,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|12|BATTERY LOW          |ALERTS THE OPERATOR|
+|10|BATTERY LOW          |ALERTS THE OPERATOR|
 
 
 # **TABLE 4**
@@ -51,7 +49,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 |STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|14| SWITCH OFF| COMPLETE SHUTDOWN |
+|11| SWITCH OFF| COMPLETE SHUTDOWN |
 
 
 # **BLACK BOX**
