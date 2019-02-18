@@ -16,6 +16,8 @@
 
 # **Component Hierarchy**
 
+![heirarchy](https://user-images.githubusercontent.com/46898624/52943478-40b00f80-3393-11e9-9088-60ae5d20ea23.JPG)
+
 
 ## **Interactions between subsystems**
 
