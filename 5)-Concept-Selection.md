@@ -44,10 +44,10 @@ The best concept selected is
 |               |Efficiency|     8    | It can lift trash accurately  |
 |               |Storage Capacity| 9  | It can store trash based on types |
 |               |Cost|       -8  |  Its more costly because of parts used|
-|3              |Attractive|   datum  |         -     |
-|               |Efficiency|    datum     |      -        |
-|               |Storage Capacity|    datum     |  -            |
-|               |Cost|    datum     |     -   |
+|3              |Attractive| -|  datum  |  
+|               |Efficiency|- |   datum     |  
+|               |Storage Capacity| -|   datum     | 
+|               |Cost| -| datum     | 
 |4              |Attractive|      14   | It is extremely attractive  |
 |               |Efficiency|      8  |    It can pick specific trash          |
 |               |Storage Capacity|    9     |     It can store more based on trash type         |
