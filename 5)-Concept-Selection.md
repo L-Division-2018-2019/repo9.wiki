@@ -48,10 +48,10 @@ The best concept selected is
 |               |Efficiency|    datum     |      -        |
 |               |Storage Capacity|    datum     |  -            |
 |               |Cost|    datum     |     -   |
-|4              |Attractive|      ++   | It is extremely attractive  |
-|               |Efficiency|      +   |    It can pick specific trash          |
-|               |Storage Capacity|    +     |     It can store more based on trash type         |
-|               |Cost|     --   |    Parts used it in are more and hence make it too expensive   |
+|4              |Attractive|      14   | It is extremely attractive  |
+|               |Efficiency|      8  |    It can pick specific trash          |
+|               |Storage Capacity|    9     |     It can store more based on trash type         |
+|               |Cost|     -16 |    Parts used it in are more and hence make it too expensive   |
 
 
 
