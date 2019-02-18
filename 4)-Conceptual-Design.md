@@ -26,35 +26,32 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 |-----|-----------------|-------------|
 |4| SWITCH ON       |                               |
 |5|                 |SYSTEMS GET STARTED|
-|6| Remote-controlled commands |
-|7|               |BOT STARTS MOVING|
-|8|                |EMITS BEEPING SOUND TO LET PEOPLE KNOW OF ITS PRESENCE|
+|6| REMOTE CONTROLLED COMMANDS |
+|7| PRESS F               |BOT STARTS MOVING Forward
+|8| PRESS B|BOT MOVES BACKWARD|
+|9| PRESS R |BOT MOVES RIGHT|
+|10| PRESS L|BOT MOVES LEFT|
+|11|                |SIMULTANEOUSLY EMITS PERIODIC SOUND TO LET PEOPLE KNOW OF ITS PRESENCE|
 
 
-# TABLE 3 
 
-## **USE CASE 3 OBSTACLE SENSING MECHANISM**
 
-|STEPS|SCENARIO| ROBOT ACTIONS|
-|-----|-----------------|-------------|
-|7|OBSTACLE ON PATH          | CHANGES TO ALTERNATE PATH|
+# **TABLE 3**
 
-# **TABLE 4**
-
-## **USE CASE 4 SENSING AND ALERTING**
+## **USE CASE 3 SENSING AND ALERTING**
 
 |STEPS| SCENARIO| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|8|BATTERY LOW          |ALERTS THE OPERATOR|
-|9|BIN FULL             |MOVES TO DUMPING AREA ON PROJECTED PATH|
+|12|BATTERY LOW          |ALERTS THE OPERATOR|
 
-# **TABLE 5**
 
-## **USE CASE 5  ENDING THE PROCESS**
+# **TABLE 4**
+
+## **USE CASE 4  ENDING THE PROCESS**
 
 |STEPS| USER ACTION| ROBOT ACTIONS|
 |-----|-----------------|-------------|
-|10| SWITCH OFF| COMPLETE SHUTDOWN |
+|14| SWITCH OFF| COMPLETE SHUTDOWN |
 
 
 # **BLACK BOX**
