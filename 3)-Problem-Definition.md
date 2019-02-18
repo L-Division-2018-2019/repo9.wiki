@@ -92,12 +92,6 @@ Design an attractive and semi-automatic beach cleaning robot. It must cost less 
 
 •   Must motivate the people when it collects the garbage
 
-•   Must move in specific track and come back after the work is over
-
-
-
-
-
 
 
 
