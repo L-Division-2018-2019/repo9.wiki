@@ -64,8 +64,7 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 # **GLASS BOX**
 
-![glass](https://user-images.githubusercontent.com/46898624/52761685-58f1f880-303a-11e9-9ecc-791e21008f5d.JPG)
-
+![capture](https://user-images.githubusercontent.com/46890620/52946094-36910f80-3399-11e9-9925-2595941f54db.PNG)
 
 
 
