@@ -19,7 +19,7 @@ Ease of use
 |Storage Capacity| 9   |
 |cost|   8   |
 
-# **Pugh Chart**
+# **PUGH CHART**
 |Objective|Weight|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Attractive|  7      |     0        |     +        |  DATUM      |      ++       |             
@@ -30,7 +30,7 @@ Ease of use
 |-Score|             |        8     |          -8   |  DATUM      |        -16    |             
 |Total|              |         8    |          16   |  DATUM      |        15     |   
 
-The best concept selected is 
+The best concept according to the above chart would be Design Idea 2.
 
 # **JUSTIFICATIONS**
 
