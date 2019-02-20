@@ -5,7 +5,8 @@ Design an attractive and automatic beach cleaning robot, whose cost should not e
 
 # **FUNCTION TREE**
 
-![ft](https://user-images.githubusercontent.com/46898624/52912291-6e368380-32d5-11e9-9796-b1397516e69c.JPG)
+(https://user-images.githubusercontent.com/46898624/53065972-e67a9000-34f3-11e9-9791-56615381b974.JPG)
+
 
 
 
