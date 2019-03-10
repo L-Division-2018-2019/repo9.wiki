@@ -2,15 +2,16 @@
 
 ## **CIRCUIT DIAGRAM**
 
-|S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
-|----|----------|-------------|--------|-------------------|-----------|
-|1|
 
 
 ## **FLOW CHART**
 
 
 ## **BILL OF MATERIALS**
+
+|S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
+|----|----------|-------------|--------|-------------------|-----------|
+|1|
 
 
 # **BUILDING PHASE**
