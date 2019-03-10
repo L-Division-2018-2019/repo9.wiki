@@ -1,5 +1,4 @@
 # **PLANNING PHASE**
-arm
 
 ## **CIRCUIT DIAGRAM**
 
