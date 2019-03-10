@@ -7,6 +7,8 @@ arm
 
 ## **FLOW CHART**
 
+![ARM](https://user-images.githubusercontent.com/46890620/54083648-643ff780-434c-11e9-8ffa-26a076d25b1b.png)
+
 
 ## **BILL OF MATERIALS**
 
