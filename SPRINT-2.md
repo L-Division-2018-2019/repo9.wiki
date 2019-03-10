@@ -5,6 +5,7 @@
 
 
 ## **FLOW CHART**
+![BIN](https://user-images.githubusercontent.com/46890620/54083667-b1bc6480-434c-11e9-960f-363acb55358c.png)
 
 
 ## **BILL OF MATERIALS**
