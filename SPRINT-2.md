@@ -1,1 +1,16 @@
-.
+# **PLANNING PHASE **
+
+## **CIRCUIT DIAGRAM**
+
+
+
+## **FLOW CHART**
+
+
+## **BILL OF MATERIALS**
+
+
+# **BUILDING PHASE**
+
+## **3D MODEL**
+
