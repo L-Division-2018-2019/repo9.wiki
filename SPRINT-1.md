@@ -13,12 +13,12 @@
 
 |s no | PART NAME       | MATERIAL USED  |   QUANTITY  |  FABRICATION PROCESS   | DESCRIPTION |
 |:---:|:---------------:|:-------------:|:------------:|:----------------------:|:-----------:|
-| 1   | Shovel         | Aluminium       |      1       |  Pick and place        |      -      |
-| 2   | Arm             | Acrylic       |      1       |  Pick and place        |      -      |
-| 3   | Toy Servo       |     -         |      1       |    Pick and place      |    10*16    |
-| 4   | Metal Servo     |     -         |      2       |    Pick and place      |    20*22    |
-| 5   | Jumping Wires   |    -          |      25     |    Pick and place   |      -      |
-|6|DC Motor|        | 1| Rotation|-|
+| 1   | Shovel         | Aluminium       |      1       |  Pick and place garbage        |      -      |
+| 2   | Arm             | Acrylic       |      1       | Pick and place garbage      |      -      |
+| 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |    10*16    |
+| 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |    20*22    |
+| 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
+|6|DC Motor|        | 1| Pick and place garbage|-|
 
 # **BUILDING PHASE**
 
