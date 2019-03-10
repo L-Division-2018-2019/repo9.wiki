@@ -1,4 +1,4 @@
-# **PLANNING PHASE **
+# **PLANNING PHASE**
 
 ## **CIRCUIT DIAGRAM**
 
