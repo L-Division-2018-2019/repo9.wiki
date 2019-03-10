@@ -2,6 +2,7 @@
 
 ## **CIRCUIT DIAGRAM**
 
+![bin](https://user-images.githubusercontent.com/46890566/54085314-f3f0a080-4362-11e9-8d4c-553ebcd426f5.JPG)
 
 
 ## **FLOW CHART**
