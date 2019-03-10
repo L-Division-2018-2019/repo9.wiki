@@ -14,6 +14,8 @@
 |S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
 |----|----------|-------------|--------|-------------------|-----------|
 |1|   BIN| Aluminium|1| storing the garbage||
+|2|DC motor|1|rotating the bin|
+|3|Jumping wires|12|| |
 
 # **BUILDING PHASE**
 
