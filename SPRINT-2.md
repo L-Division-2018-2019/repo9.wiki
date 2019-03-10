@@ -13,7 +13,7 @@
 
 |S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
 |----|----------|-------------|--------|-------------------|-----------|
-|1|
+|1|   BIN| Aluminium|1| storing the garbage||
 
 # **BUILDING PHASE**
 
