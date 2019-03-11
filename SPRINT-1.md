@@ -20,6 +20,7 @@
 | 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
 |6|DC Motor|        | 1| Pick and place garbage|-|
 
+
 # **BUILDING PHASE**
 
 ## **3D MODEL**
