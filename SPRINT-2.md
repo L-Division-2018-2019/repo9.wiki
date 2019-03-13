@@ -17,6 +17,8 @@
 |2|DC motor||1 |rotating the bin| |
 |3|Jumping wires||12| | |
 |4|Relay Module||1||It is used to run the dc motor|
+|5|Cam|acrylic|1|It is used to lift the bin|
+
 # **BUILDING PHASE**
 
 ## **3D MODEL**
