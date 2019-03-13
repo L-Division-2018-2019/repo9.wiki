@@ -21,3 +21,4 @@
 
 ## **3D MODEL**
 
+![bin system](https://user-images.githubusercontent.com/46890566/54312374-d2aae100-45fc-11e9-8a38-28b11d0b3685.JPG)
