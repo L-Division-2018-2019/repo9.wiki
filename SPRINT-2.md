@@ -13,10 +13,10 @@
 
 |S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
 |----|----------|-------------|--------|-------------------|-----------|
-|1|   BIN| Aluminium|1| storing the garbage||
+|1|   BIN| Acrylic|1| storing the garbage||
 |2|DC motor||1 |rotating the bin| |
 |3|Jumping wires||12| | |
-
+|4|Relay Module||1||It is used to run the dc motor|
 # **BUILDING PHASE**
 
 ## **3D MODEL**
