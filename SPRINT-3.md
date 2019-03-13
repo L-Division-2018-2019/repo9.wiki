@@ -13,7 +13,7 @@
 
 |S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
 |----|----------|-------------|--------|-------------------|-----------|
-|1| BOT chasis|Acyrlic|1|||
+|1| BOT chassis|Acrylic|1|||
 |2|Conveyor belt||1|Movement of the bot| |
 |3|Dc motors||2|Movement of the bot| |
 |4|Jumping Wires||19|| 
