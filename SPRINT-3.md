@@ -13,11 +13,11 @@
 
 |S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
 |----|----------|-------------|--------|-------------------|-----------|
-|1| BOT chasis|Acyrlic|3|Movement of the bot||
+|1| BOT chasis|Acyrlic|1|||
 |2|Conveyor belt||1|Movement of the bot| |
 |3|Dc motors||2|Movement of the bot| |
-|4|Jumping Wires||24|Movement of the bot| 
-
+|4|Jumping Wires||19|| 
+|5|Wheels | |2 pairs|Movement of robot|
 
 # **BUILDING PHASE**
 
