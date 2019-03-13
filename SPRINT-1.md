@@ -13,7 +13,7 @@
 
 |s no | PART NAME       | MATERIAL USED  |   QUANTITY  |  FABRICATION PROCESS   | DESCRIPTION |
 |:---:|:---------------:|:-------------:|:------------:|:----------------------:|:-----------:|
-| 1   | Shovel         | Aluminium       |      1       |  Pick and place garbage        |      -      |
+| 1   | Shovel          |PLastic        |      1       |  Pick and place garbage        |      -      |
 | 2   | Arm             | Acrylic       |      1       | Pick and place garbage      |      -      |
 | 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |    10*16    |
 | 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |    20*22    |
