@@ -18,15 +18,15 @@
 | 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
 |6|DC Motor|        | 1| Pick and place garbage|-|
 |7|   BIN| Acrylic|1| storing the garbage||
-|8|DC motor||1 |rotating the bin| |
-|9|Jumping wires||12| | |
-|10|Relay Module||1|It is used to run the dc motor| |
-|11|Cam|acrylic|1|It is used to lift the bin|
-|12| BOT chassis|Acrylic|1|||
-|13|Conveyor belt|Plastic|1|Movement of the bot| |
-|14|Dc motors||2|Movement of the bot| |
-|15|Jumping Wires||19|| 
-|16|Wheels | |2 pairs|Movement of robot|
+
+|8|Jumping wires||12| | |
+|9|Relay Module||1|It is used to run the dc motor| |
+|10|Cam|acrylic|1|It is used to lift the bin|
+|11| BOT chassis|Acrylic|1|||
+|12|Conveyor belt|Plastic|1|Movement of the bot| |
+|13|Dc motors||2|Movement of the bot| |
+|14|Jumping Wires||19|| 
+|15|Wheels | |2 pairs|Movement of robot|
 
 
 
