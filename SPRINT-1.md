@@ -15,8 +15,8 @@
 |:---:|:---------------:|:-------------:|:------------:|:----------------------:|:-----------:|
 | 1   | Shovel          |PLastic        |      1       |  Pick and place garbage        |      -      |
 | 2   | Arm             | Acrylic       |      1       | Pick and place garbage      |      -      |
-| 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |    10*16    |
-| 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |    20*22    |
+| 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |    -    |
+| 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |    -    |
 | 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
 |6|DC Motor|        | 1| Pick and place garbage|-|
 
