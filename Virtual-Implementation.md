@@ -6,6 +6,7 @@
 
 # **Flow Chart**
 
+![Untitled Diagram](https://user-images.githubusercontent.com/46890620/54517960-14cf7c00-4989-11e9-9cd6-2bbb99b7ddb1.png)
 
 
 # **Bill Of Materials**
