@@ -13,12 +13,11 @@
 |:---:|:---------------:|:-------------:|:------------:|:----------------------:|:-----------:|
 | 1   | Shovel          |PLastic        |      1       |  Pick and place garbage        |      -      |
 | 2   | Arm             | Acrylic       |      1       | Pick and place garbage      |      -      |
-| 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |    10*16    |
-| 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |    20*22    |
+| 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |        |
+| 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |       |
 | 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
 |6|DC Motor|        | 1| Pick and place garbage|-|
 |7|   BIN| Acrylic|1| storing the garbage||
-
 |8|Jumping wires||12| | |
 |9|Relay Module||1|It is used to run the dc motor| |
 |10|Cam|acrylic|1|It is used to lift the bin|
