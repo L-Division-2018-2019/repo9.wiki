@@ -17,4 +17,10 @@
 | 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |    20*22    |
 | 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
 |6|DC Motor|        | 1| Pick and place garbage|-|
+|1|   BIN| Acrylic|1| storing the garbage||
+|2|DC motor||1 |rotating the bin| |
+|3|Jumping wires||12| | |
+|4|Relay Module||1||It is used to run the dc motor|
+|5|Cam|acrylic|1|It is used to lift the bin|
+
 
