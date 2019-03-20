@@ -23,4 +23,6 @@
 
 ## **3D MODEL**
 
-![wheel system](https://user-images.githubusercontent.com/46890566/54312422-f2420980-45fc-11e9-928c-d67ab774776c.JPG)
+![WHEEL23](https://user-images.githubusercontent.com/46890566/54659565-55013c80-4af8-11e9-9c76-5f2cbed2fb31.JPG)
+
+## **WHEEL**
