@@ -1,5 +1,7 @@
 # **Team 5's Eng. Exploration Project**
 
+# ** Project: Beach Cleaning Robot**
+
 ## **Members**
 
 Sambhav Jain
