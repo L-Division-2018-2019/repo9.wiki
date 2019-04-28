@@ -15,17 +15,16 @@ The Government of India, Coast Guards at Beaches
 |  2  |  Should it collect waste while moving or stop when there is waste to collect? |It must be movable.|                       
 |  3  |  How do you want the build of the robot to be? | It should be attractive. |
 |4| What safety measures do you want on board?| It should be shockproof. |                 
-|5|What do you want the robot to do when the power is low? |Alert Operator.|Functions
-|6|Do you want it to move be completely silent or have an alarm on board ?| Alert the people|
-|7|What do you want the robot to do with the collected wastes?|It must be able to store it.|
-|8|In particular, what do you want the robot to do after collecting the waste?|Must alert the operator once the capacity is full|
-|9|What must the robot do when it faces obstacle?|It must move in different direction|
-|10|What must the robot do when it collects the waste?| It must motivate people|
-|11|What should be the size of the robot?|Must not exceed a 15x10x10-inch.|Constraints
-|12|What about its speed ?|speed must be less than 0.1m/s|
-|13|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
-|14|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
-|15|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
+
+|5|Do you want it to move be completely silent or have an alarm on board ?| Move silently|Functions|
+|6|What do you want the robot to do with the collected wastes?|It must be able to store it.|
+|7|In particular, what do you want the robot to do after collecting the waste?|Must alert the operator once the capacity is full|
+|8|What must the robot do when it faces obstacle?|It must move in different direction|
+|9|What should be the size of the robot?|Must not exceed a 15x10x10-inch.|Constraints
+|10|What about its speed ?|speed must be less than 0.1m/s|
+|11|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
+|12|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
+|13|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
 
 
 # **Requirement table from the survey**
@@ -80,9 +79,6 @@ Design an attractive and semi-automatic beach cleaning robot. It must cost less 
 ### **Functions**
 
 
-•   Must be able to draw the attention of people to make them aware of its presence.
-
-
 •   Must be able to store the collected garbage into the bin
 
 •   Must be able to alert the operator once the bin is full
@@ -95,7 +91,7 @@ Design an attractive and semi-automatic beach cleaning robot. It must cost less 
 
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an attractive and semi-automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams, and its speed must be less than 0.1 m/s at a time it must be able to draw the attention of people of its presence.It must be able to store the collected garbage into the bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
+Design an attractive and semi-automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams, and its speed must be less than 0.1 m/s.It must be able to store the collected garbage into the bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
 
 
 
