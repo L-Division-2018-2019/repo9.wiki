@@ -1,4 +1,4 @@
-# **Team 5's Eng. Exploration Project**
+# **Team 5's Engineering Exploration Project**
 
 # **Project: Beach Cleaning Robot**
 
@@ -14,4 +14,4 @@ Akshay Malavade
 
 ## **Guide**
 
-Mr. Kaushik Malibhat
+Mr. Kaushik
