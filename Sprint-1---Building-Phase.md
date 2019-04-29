@@ -11,6 +11,6 @@ As the robot starts moving forward, it starts transferring waste from the beach.
 
 # **Program of Chassis Movement**
 
-![CHASSIS](https://user-images.githubusercontent.com/46890620/56883276-d2b75100-6a83-11e9-8e5b-399b35f84b25.p
+![CHASSIS](https://user-images.githubusercontent.com/46890620/56883276-d2b75100-6a83-11e9-8e5b-399b35f84b25.png)
 
 
