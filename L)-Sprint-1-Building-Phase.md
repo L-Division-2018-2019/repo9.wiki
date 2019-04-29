@@ -17,12 +17,16 @@ As the robot starts moving forward, it starts transferring waste from the beach.
 
 ![2](https://user-images.githubusercontent.com/46898624/56850936-be117680-6926-11e9-9639-2f714349ee87.PNG)
 
+figure A
+
 What the ground sees when the robot is put to work.
 
 
 
 
 ![1](https://user-images.githubusercontent.com/46898624/56850931-af2ac400-6926-11e9-93e9-03a145b665fb.PNG)
+
+figure B
 
 The Bread-Board making all connections versatile.
 
