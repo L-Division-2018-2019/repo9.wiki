@@ -28,12 +28,11 @@
 ![Capture](https://user-images.githubusercontent.com/46890620/54520802-87435a80-498f-11e9-80cc-b3395117dfd9.PNG)
 
 **A**
-
- ## **Figure A SHOVEL**
+**Figure A SHOVEL**
 
 
 
 ![ARM23](https://user-images.githubusercontent.com/46890566/54659477-f936b380-4af7-11e9-846d-04cabee5f8ee.JPG)
 
 **B**
-## **Figure B ARM**
+**Figure B ARM**
