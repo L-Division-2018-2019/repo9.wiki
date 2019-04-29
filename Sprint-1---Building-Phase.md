@@ -2,8 +2,8 @@
 
 ## **Fabrication Plan**
 
-1) Aluminum Chasis.
-2) Conveyor Wheel System.
+1) Aluminum Chassis which holds the arm and the bin.
+2) Conveyor Wheel System for the movement of the bin.
 
 # **Interaction Aspect Details.**
 
