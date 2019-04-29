@@ -2,9 +2,9 @@
 
 ## **Fabrication Plan.**
 
-1) Acrylic Arm.
-2) Foam Bin.
-3) Metal Sheet Shovel.
+1) Acrylic Arm which is made by laser cutting and drilling 3 mm,4 mm and 5 mm holes
+2) Foam Bin to hold the collected garbage.
+3) Metal Sheet Shovel made from sheet metal work and by drilling 4 mm holes to collect garbages on the beach.
 
 # **Interaction Aspect Details.**
 
