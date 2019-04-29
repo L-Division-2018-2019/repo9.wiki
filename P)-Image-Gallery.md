@@ -1,6 +1,6 @@
 ![3](https://user-images.githubusercontent.com/46898624/56850938-c964a200-6926-11e9-91eb-55ee02405e4c.PNG)
 
- The Sophisticated Arm System of the robot.
+ The Sophisticated Arm System of the Robot.
 
 
 
