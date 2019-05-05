@@ -30,7 +30,7 @@ The Government of India, Coast Guards at Beaches
 |----------------------------|----------------------------------|
 |Based on the weight of garbage the robot can pick|Robot should be capable of carrying garbage around 150-200 grams.|
 |Based on the client's budget|The cost of the robot should be within Rs.5000.|
-|Based on garbage picked by the robot|The robot should collect garbage, and store in bin and alert once it is full.|
+|Based on garbage picked by the robot|The robot should collect garbage, and store in bin.|
 |Based on the client's operating sped of the robot|The robot should move less than 0.1m/s.|
 |Based on the client's expectations|The robot should be less than 5kg in weight.|
 
@@ -79,17 +79,15 @@ Design an attractive and semi-automatic beach cleaning robot. It must cost less 
 
 •   Must be able to store the collected garbage into the bin
 
-•   Must be able to alert the operator once the bin is full
+•   It must move silently.
 
 •   Must be able to change its path when it encounters an obstacle
 
 
 
-
-
 ## **Problem Definition VERSION 3(Including objectives, constraints and Functions)**
 
-Design an attractive and semi-automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams, and its speed must be less than 0.1 m/s.It must be able to store the collected garbage into the bin and alert the operator once the bin is full, The bot should be able to change its path on encountering an obstacle.
+Design an attractive and semi-automatic beach cleaning robot, whose cost should not exceed RS.5000 and weight should not exceed 5 kg. There is a size constraint of having the dimensions less than 15 x 10 x 10 inch and should be able to collect the garbage of weight spanning between 150-200 grams, and its speed must be less than 0.1 m/s.It must be able to store the collected garbage into the bin and move silently, The bot should be able to change its path on encountering an obstacle.
 
 
 
