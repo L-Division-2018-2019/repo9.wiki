@@ -1,12 +1,14 @@
-# **PLANNING PHASE**
+# **ARM**
 
+
+# **PLANNING PHASE**
 ## **CIRCUIT DIAGRAM**
 
 ![ARM2](https://user-images.githubusercontent.com/46890566/54085276-601ed480-4362-11e9-95c8-9e21193d855b.JPG)
 
 ## **FLOW CHART**
 
-![ARM](https://user-images.githubusercontent.com/46890620/54083648-643ff780-434c-11e9-8ffa-26a076d25b1b.png)
+![ARM](https://user-images.githubusercontent.com/46890620/57188892-2adad100-6f24-11e9-90ee-36a081095534.jpg)
 
 
 ## **BILL OF MATERIALS**
