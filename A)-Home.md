@@ -1,4 +1,4 @@
-# **Team 9's Eng. Exploration Project**
+# **Team 9's Engineering Exploration Project**
 
 # **Project: Beach Cleaning Robot**
 
