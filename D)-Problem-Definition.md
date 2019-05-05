@@ -14,17 +14,15 @@ The Government of India, Coast Guards at Beaches
 |  1  |  Should the robot be fully automatic or semi automatic? |     Semi-automatic                       | Objectives          
 |  2  |  Should it collect waste while moving or stop when there is waste to collect? |It must be movable.|                       
 |  3  |  How do you want the build of the robot to be? | It should be attractive. |
-|4| What safety measures do you want on board?| It should be shockproof. |                 
-
+|4| What safety measures do you want on board?| It should be shockproof. |   |              
 |5|Do you want it to move be completely silent or have an alarm on board ?| Move silently|Functions|
-|6|What do you want the robot to do with the collected wastes?|It must be able to store it.|
-|7|In particular, what do you want the robot to do after collecting the waste?|Must alert the operator once the capacity is full|
-|8|What must the robot do when it faces obstacle?|It must move in different direction|
-|9|What should be the size of the robot?|Must not exceed a 15x10x10-inch.|Constraints
-|10|What about its speed ?|speed must be less than 0.1m/s|
-|11|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
-|12|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
-|13|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
+|6|What do you want the robot to do with the collected wastes?|It must be able to store it.||
+|7|What must the robot do when it faces obstacle?|It must move in different direction|
+|8|What should be the size of the robot?|Must not exceed a 15x10x10-inch.|Constraints
+|9|What about its speed ?|speed must be less than 0.1m/s|
+|10|What should be the weight of the robot?|Keep it less than 5 kg so that it is portable.|
+|11|What kind of garbage at the beach should the robot be able to pick?|Garbage around the size of a soft drink can, plastics, glass, wet clothes, etc.. |
+|12|What should be the cost of the robot?|Keep it under Rs.5000 so that we can order in bulk after the prototype stage.|
 
 
 # **Requirement table from the survey**
