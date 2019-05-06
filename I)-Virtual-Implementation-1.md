@@ -1,28 +1,28 @@
-# **CHASSIS**
-
 # **PLANNING PHASE**
 
 ## **CIRCUIT DIAGRAM**
 
-![bin](https://user-images.githubusercontent.com/46890566/54085314-f3f0a080-4362-11e9-8d4c-553ebcd426f5.JPG)
+![wheel 2](https://user-images.githubusercontent.com/46890566/54085290-893f6500-4362-11e9-9e76-7716357d7921.JPG)
 
 
 ## **FLOW CHART**
-![BIN](https://user-images.githubusercontent.com/46890620/54083667-b1bc6480-434c-11e9-960f-363acb55358c.png)
+![WHEELS](https://user-images.githubusercontent.com/46890620/54083664-9fdac180-434c-11e9-9a6f-e459e8e77ca3.png)
 
 
 ## **BILL OF MATERIALS**
 
 |S.NO.|PART NAME|MATERIAL USED|QUANTITY|FABRICATION PROCESS|DESCRIPTION|
 |----|----------|-------------|--------|-------------------|-----------|
-|1|   BIN| Acrylic|1| storing the garbage||
-|2|DC motor||1 |rotating the bin| |
-|3|Jumping wires||12| | |
-|4|Relay Module||1|it is used to run dc motor| |
-|5|Cam|acrylic|1|It is used to lift the bin|
+|1| BOT chassis|Acrylic|1|||
+|2|Conveyor belt|Plastic|1|Movement of the bot| |
+|3|Dc motors||2|Movement of the bot| |
+|4|Jumping Wires||19|| 
+|5|Wheels | |2 pairs|Movement of robot|
 
 # **BUILDING PHASE**
 
 ## **3D MODEL**
 
-![bin system](https://user-images.githubusercontent.com/46890566/54312374-d2aae100-45fc-11e9-8a38-28b11d0b3685.JPG)
+![WHEEL23](https://user-images.githubusercontent.com/46890566/54659565-55013c80-4af8-11e9-9c76-5f2cbed2fb31.JPG)
+
+## **WHEEL**
