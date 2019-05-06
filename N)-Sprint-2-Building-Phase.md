@@ -15,13 +15,13 @@ The waste collected by the metal sheet shovel gets transferred to the foam sheet
 
 ![ARM](https://user-images.githubusercontent.com/46890620/56883278-d3e87e00-6a83-11e9-8bf5-e01e611c4273.png)
 
-figure A
+Figure A
 
 # **Working Phase Implementation**
 
 ![3](https://user-images.githubusercontent.com/46898624/56850938-c964a200-6926-11e9-91eb-55ee02405e4c.PNG)
 
-figure B
+Figure B
 
  The Sophisticated Arm System of the Robot.
 
