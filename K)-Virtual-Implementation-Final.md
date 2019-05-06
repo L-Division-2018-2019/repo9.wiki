@@ -2,13 +2,14 @@
 
 ![FINAL_CKT](https://user-images.githubusercontent.com/46890620/57206640-01ce4500-6fe5-11e9-9e2c-b050a64d8139.PNG)
 
-
+Figure A Circuit Diagram
 
 
 # **Flow Chart**
 
 ![FINAL](https://user-images.githubusercontent.com/46890620/57189026-8312d280-6f26-11e9-8993-3e0dc4523258.jpg)
 
+Figure B Flow Chart
 
 
 # **Bill Of Materials**
@@ -36,3 +37,5 @@
 # **3D MODEL**
 
 ![ROBOT](https://user-images.githubusercontent.com/46890566/54659682-e40e5480-4af8-11e9-9324-327363f2065a.JPG)
+
+Figure C Beach Cleaning Bot Virtual Integration
