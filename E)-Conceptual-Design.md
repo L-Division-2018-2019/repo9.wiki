@@ -1,7 +1,9 @@
 
 # **FUNCTION TREE**
 
-![fttttttttttttttttttttttttttttttttttttttttjpg](https://user-images.githubusercontent.com/46898624/53065972-e67a9000-34f3-11e9-9791-56615381b974.JPG)
+![2222](https://user-images.githubusercontent.com/46898624/57209725-4d89ea00-6ff7-11e9-9961-93c415b463f0.PNG)
+
+
 
 
 
