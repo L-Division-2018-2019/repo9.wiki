@@ -1,7 +1,8 @@
 # **Circuit**
 
+![FINAL_CKT](https://user-images.githubusercontent.com/46890620/57206640-01ce4500-6fe5-11e9-9e2c-b050a64d8139.PNG)
 
-![full 2](https://user-images.githubusercontent.com/46890566/54516497-1a2ac780-4985-11e9-8513-aa713e6cbe8b.JPG)
+
 
 
 # **Flow Chart**
