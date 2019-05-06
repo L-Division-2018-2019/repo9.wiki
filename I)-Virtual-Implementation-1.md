@@ -2,11 +2,13 @@
 
 ## **CIRCUIT DIAGRAM**
 
-![wheel 2](https://user-images.githubusercontent.com/46890566/54085290-893f6500-4362-11e9-9e76-7716357d7921.JPG)
+![CHASSIS CKT](https://user-images.githubusercontent.com/46890620/57206725-bff1ce80-6fe5-11e9-9319-e6e774a5eb37.PNG)
+
 
 
 ## **FLOW CHART**
-![WHEELS](https://user-images.githubusercontent.com/46890620/54083664-9fdac180-434c-11e9-9a6f-e459e8e77ca3.png)
+
+![CHASSIS](https://user-images.githubusercontent.com/46890620/57206754-f4658a80-6fe5-11e9-9eb3-9a1ec781cfdf.jpg)
 
 
 ## **BILL OF MATERIALS**
