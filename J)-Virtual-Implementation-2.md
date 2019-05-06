@@ -4,7 +4,8 @@
 # **PLANNING PHASE**
 ## **CIRCUIT DIAGRAM**
 
-![ARM2](https://user-images.githubusercontent.com/46890566/54085276-601ed480-4362-11e9-95c8-9e21193d855b.JPG)
+![ARM_CKT](https://user-images.githubusercontent.com/46890620/57206596-8ec4ce80-6fe4-11e9-98cc-809a604e30a1.PNG)
+
 
 ## **FLOW CHART**
 
