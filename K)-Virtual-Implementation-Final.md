@@ -19,7 +19,7 @@ Figure B Flow Chart
 | 2   | Arm             | Acrylic       |      1       | Pick and place garbage      |      -      |
 | 3   | Toy Servo       |     -         |      1       |   Pick and place garbage    |        |
 | 4   | Metal Servo     |     -         |      2       |   Pick and place garbage    |       |
-| 5   | Jumping Wires   |    -          |      25     |   Pick and place garbage |      -      |
+| 5   | Jumper Wires   |    -          |      25     |   Pick and place garbage |      -      |
 |6|DC Motor|        | 1| Pick and place garbage|-|
 |7|   BIN| Acrylic|1| storing the garbage||
 |8|Jumping wires||12| | |
@@ -28,7 +28,7 @@ Figure B Flow Chart
 |11| BOT chassis|Acrylic|1|||
 |12|Conveyor belt|Plastic|1|Movement of the bot| |
 |13|Dc motors||2|Movement of the bot| |
-|14|Jumping Wires||19|| 
+|14|Jumper Wires||19|| 
 |15|Wheels | |2 pairs|Movement of robot|
 
 
